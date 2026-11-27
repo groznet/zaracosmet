@@ -1,0 +1,91 @@
+{{- /* /blog/{slug}/ — single post from content/blog/{slug}.md */ -}}
+{{ define "head" }}{{ partial "blog-head.html" . }}{{ end }}
+{{ define "main" }}
+    <main>
+        <!-- Breadcrumbs: Главная → Блог → {Post} -->
+        <div class="bg-gray-50 border-y border-gray-100">
+            <div class="container mx-auto px-4 py-3">
+                <nav aria-label="Хлебные крошки" class="flex items-center text-sm text-gray-500 flex-wrap gap-y-1">
+                    <a href="/" class="hover:text-primary transition">Главная</a>
+                    <i class="fas fa-chevron-right mx-2 text-xs"></i>
+                    <a href="/blog/" class="hover:text-primary transition">Блог</a>
+                    <i class="fas fa-chevron-right mx-2 text-xs"></i>
+                    <span class="text-primary font-medium truncate max-w-[200px] sm:max-w-none">{{ .Title }}</span>
+                </nav>
+            </div>
+        </div>
+
+        <section class="py-10 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row gap-10">
+                <!-- Post (left side, 2/3 width) -->
+                <article class="lg:w-2/3">
+                <div class="flex flex-wrap items-center gap-2 text-sm text-gray-500 mb-3">
+                    <span class="text-primary font-medium">{{ .Params.rubric }}</span>
+                    <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                    <time datetime="{{ .Date.Format "2006-01-02" }}"><i class="far fa-calendar-alt mr-1"></i>{{ .Date | time.Format ":date_long" }}</time>
+                    <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+                    <span><i class="far fa-clock mr-1"></i>{{ .ReadingTime }} мин чтения</span>
+                </div>
+                <h1 class="text-3xl md:text-4xl font-bold font-heading mb-4 leading-tight">{{ .Title }}</h1>
+                <p class="text-lg text-gray-600 mb-8">{{ .Description }}</p>
+
+                <div class="rounded-2xl overflow-hidden mb-10 bg-pink-50">
+                    <img src="{{ .Params.image }}" alt="{{ .Title }}" onerror="this.onerror=null;this.src='/assets/images/placeholder.svg'" class="w-full h-64 md:h-96 object-cover">
+                </div>
+
+                <div class="post-content">
+                    {{ .Content }}
+                </div>
+
+                <!-- Messenger CTA -->
+                <div class="flex flex-col sm:flex-row gap-3 mt-8">
+                    <a href="{{ partial "wa-link.html" "" }}" target="_blank" rel="noopener" class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-lg transition flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i> Задать вопрос в WhatsApp
+                    </a>
+                    <a href="{{ hugo.Data.settings.telegram }}" target="_blank" rel="noopener" class="flex-1 border-2 border-primary text-primary hover:bg-primary/10 font-medium py-3 px-6 rounded-lg transition flex items-center justify-center gap-2">
+                        <i class="fab fa-telegram text-lg"></i> Написать в Telegram
+                    </a>
+                </div>
+                </article>
+
+                {{ partial "blog-sidebar.html" (dict "posts" .CurrentSection.Pages.ByDate.Reverse "current" .) }}
+                </div>
+            </div>
+        </section>
+
+        <!-- Products from the related category -->
+        {{- with .Params.related_category }}
+        {{- $cat := index (where hugo.Data.categories "slug" .) 0 }}
+        {{- with first 4 (where hugo.Data.products "category" .) }}
+        <section class="py-12 bg-gray-50 border-t border-gray-100">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-2">
+                    <h2 class="text-2xl font-bold font-heading">Товары по теме</h2>
+                    <a href="/catalog/{{ $cat.slug }}/" class="text-primary font-medium hover:underline">{{ $cat.title }} <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5">
+                    {{- range . }}
+                    {{ partial "product-card.html" (dict "p" . "img" "h-48") }}
+                    {{- end }}
+                </div>
+            </div>
+        </section>
+        {{- end }}
+        {{- end }}
+
+        <!-- Other posts -->
+        {{- with first 2 (where .CurrentSection.Pages.ByDate.Reverse "RelPermalink" "ne" .RelPermalink) }}
+        <section class="py-12 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl font-bold font-heading mb-6">Читайте также</h2>
+                <div class="grid md:grid-cols-2 gap-6 max-w-4xl">
+                    {{- range . }}
+                    {{ partial "blog-card.html" . }}
+                    {{- end }}
+                </div>
+            </div>
+        </section>
+        {{- end }}
+    </main>
+{{ end }}

@@ -1,0 +1,147 @@
+{{ define "head" }}
+    <style>
+        /* Дополнительные стили для страницы "О компании" */
+        .mission-quote {
+            border-left: 4px solid #e11d8c;
+            background: linear-gradient(to right, #fdf2f8, transparent);
+        }
+        .value-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(225, 29, 140, 0.1), 0 10px 10px -5px rgba(225, 29, 140, 0.05);
+        }
+    </style>
+{{ end }}
+{{ define "main" }}
+    <main>
+    <!-- ========== ОСНОВНОЙ КОНТЕНТ СТРАНИЦЫ "О КОМПАНИИ" ========== -->
+    <!-- Герой-секция "О нас" -->
+    <section class="relative bg-gradient-to-r from-pink-50 to-purple-50 py-20 md:py-28">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-heading mb-6">
+                <span class="block text-primary">О компании</span>
+                <span class="block text-secondary text-2xl md:text-3xl mt-2">ZARA – ваш проводник в мире красоты</span>
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Мы объединили лучшие мировые бренды и доступные цены, чтобы каждая женщина (и мужчина) в Грозном и по всей России могла радовать себя качественной косметикой.
+            </p>
+        </div>
+    </section>
+
+    <!-- Миссия и ценности -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12 items-center mb-20">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold font-heading text-primary mb-6">Наша миссия</h2>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        Мы делаем уход за собой доступным и вдохновляющим. ZARA — это не просто магазин, а место, где рождается уверенность в своей красоте. Мы тщательно отбираем продукты, чтобы вы получали только оригинальную, безопасную и эффективную косметику.
+                    </p>
+                    <div class="mission-quote pl-6 py-4 italic text-gray-600 text-lg">
+                        «Красота требует не жертв, а правильного выбора. Мы помогаем делать этот выбор легким и приятным».
+                    </div>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+                    <img src="https://images.unsplash.com/photo-1571781418606-70265b9cce90?auto=format&fit=crop&w=600" alt="Косметика ZARA" class="rounded-xl shadow-xl object-cover w-full max-w-md lg:max-w-full">
+                </div>
+            </div>
+
+            <!-- Ценности (4 колонки) -->
+            <h3 class="text-2xl md:text-3xl font-heading font-bold text-center mb-12">Наши ценности</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="value-card bg-light p-6 rounded-xl text-center transition duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-certificate text-primary text-2xl"></i></div>
+                    <h4 class="font-bold text-lg mb-2">100% оригинал</h4>
+                    <p class="text-gray-600">Сотрудничаем только с официальными дистрибьюторами и имеем сертификаты.</p>
+                </div>
+                <div class="value-card bg-light p-6 rounded-xl text-center transition duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-hand-holding-heart text-primary text-2xl"></i></div>
+                    <h4 class="font-bold text-lg mb-2">Забота о клиенте</h4>
+                    <p class="text-gray-600">Индивидуальный подход, помощь в выборе, поддержка 24/7.</p>
+                </div>
+                <div class="value-card bg-light p-6 rounded-xl text-center transition duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-tags text-primary text-2xl"></i></div>
+                    <h4 class="font-bold text-lg mb-2">Честные цены</h4>
+                    <p class="text-gray-600">Гибкие условия для розничных и оптовых покупателей, скидки и акции.</p>
+                </div>
+                <div class="value-card bg-light p-6 rounded-xl text-center transition duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4"><i class="fas fa-rocket text-primary text-2xl"></i></div>
+                    <h4 class="font-bold text-lg mb-2">Быстрое развитие</h4>
+                    <p class="text-gray-600">Мы постоянно расширяем ассортимент и улучшаем сервис.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цифры и факты (stats) -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-primary mb-2">5+</div>
+                    <p class="text-gray-600">лет на рынке</p>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-primary mb-2">1500+</div>
+                    <p class="text-gray-600">товаров в каталоге</p>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-primary mb-2">200+</div>
+                    <p class="text-gray-600">довольных оптовиков</p>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-primary mb-2">50+</div>
+                    <p class="text-gray-600">брендов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок "Почему выбирают нас" (преимущества) -->
+    <section id="benfits" class="py-20 bg-white"></section>
+
+    <!-- Наши бренды (кратко) -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold text-center mb-12">Нам доверяют мировые бренды</h2>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+                <span class="text-2xl font-serif text-gray-400">Chanel</span>
+                <span class="text-2xl font-serif text-gray-400">Dior</span>
+                <span class="text-2xl font-serif text-gray-400">L'Oreal</span>
+                <span class="text-2xl font-serif text-gray-400">Maybelline</span>
+                <span class="text-2xl font-serif text-gray-400">Estée Lauder</span>
+                <span class="text-2xl font-serif text-gray-400">Nivea</span>
+                <span class="text-2xl font-serif text-gray-400">Garnier</span>
+            </div>
+            <div class="text-center mt-12"><a href="/brands/" class="text-primary font-medium hover:underline">Посмотреть все бренды →</a></div>
+        </div>
+    </section>
+
+    <!-- Контакты и схема проезда (кратко) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12 items-start">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-heading font-bold text-primary mb-6">Приезжайте в гости</h2>
+                    <p class="text-gray-700 mb-6">Мы находимся в самом центре Грозного. Здесь вы можете забрать заказ, проконсультироваться с нашими специалистами и познакомиться с новинками лично.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start"><i class="fas fa-map-pin text-primary mt-1 mr-4"></i><span><strong>Адрес:</strong> г. Грозный, ул. Лорсанова, 1Б/1, РТЦ Беркат (возле Автостанции)</span></li>
+                        <li class="flex items-start"><i class="fas fa-clock text-primary mt-1 mr-4"></i><span><strong>Режим работы:</strong> ежедневно 9:00 – 21:00</span></li>
+                        <li class="flex items-start"><i class="fas fa-phone-alt text-primary mt-1 mr-4"></i><span><strong>Телефон:</strong> <a href="tel:+79284793889" class="hover:underline">+7 (928) 479-38-89</a></span></li>
+                        <li class="flex items-start"><i class="fas fa-envelope text-primary mt-1 mr-4"></i><span><strong>Email:</strong> <a href="mailto:info@zaracosmet.ru" class="hover:underline">info@zaracosmet.ru</a></span></li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2 w-full h-80 bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <!-- имитация карты (iframe или картинка) -->
+                    <iframe class="w-full h-full" src="https://yandex.ru/map-widget/v1/?um=constructor%3A3b2d5c1a2c1cd4d8b1f9b5f7c5e0b2e6d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b&source=constructor" frameborder="0"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER (компонент, как на главной) ========== -->
+    <section id="newsletter-section" class="newsletter-bg py-16 text-white"></section>
+
+    <!-- ========== FOOTER (полностью скопирован с главной) ========== -->
+    
+    </main>
+{{ end }}

@@ -1,0 +1,11 @@
+{{- /*
+  WhatsApp link. Context: product title (string) or "" for a plain chat link.
+  Usage: {{ partial "wa-link.html" .title }}  →  https://wa.me/79284793889?text=Здравствуйте!%20Хочу%20заказать:%20…
+*/ -}}
+{{- $s := hugo.Data.settings -}}
+{{- $url := printf "https://wa.me/%s" (replaceRE `\D` "" $s.whatsapp) -}}
+{{- with . -}}
+  {{- $text := replace (urlquery (printf "%s%s" $s.whatsapp_message .)) "+" "%20" -}}
+  {{- $url = printf "%s?text=%s" $url $text -}}
+{{- end -}}
+{{- return $url -}}

@@ -1,0 +1,29 @@
+baseURL = "https://zaracosmet.ru/"
+locale = "ru-RU"
+defaultContentLanguage = "ru"
+title = "ZARA Cosmet"
+theme = "zaracosmet"
+
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  homeTitle = "ZARA Cosmet — оригинальная косметика в Грозном"
+  description = "Купить косметику в Грозном: уход за кожей, макияж, парфюмерия, уход за волосами Ollin. Розница и опт, заказ через WhatsApp и Telegram."
+
+# Site data (phones, categories, products) lives in /data/*.json.
+# It is also published as /data/*.json so Alpine.js (catalog filters, search) can fetch it.
+# Declaring a mount replaces Hugo's default for that target, so "static" is re-declared.
+[module]
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "data"
+    target = "static/data"
+
+[sitemap]
+  changeFreq = "weekly"

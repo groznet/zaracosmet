@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "skincare",
+    "title": "Уход за кожей",
+    "icon": "🧴",
+    "description": "Кремы, сыворотки, очищение",
+    "image": "https://files.groznet.com/zaracosmet/categories/skincare.jpg",
+    "count": 5
+  },
+  {
+    "slug": "makeup",
+    "title": "Макияж",
+    "icon": "💄",
+    "description": "Тональные средства, помады, тушь",
+    "image": "https://files.groznet.com/zaracosmet/categories/makeup.jpg",
+    "count": 5
+  },
+  {
+    "slug": "haircare",
+    "title": "Уход за волосами",
+    "icon": "💆",
+    "description": "Ollin: шампуни, маски, масла",
+    "image": "https://files.groznet.com/zaracosmet/categories/haircare.jpg",
+    "count": 5
+  },
+  {
+    "slug": "bodycare",
+    "title": "Уход за телом",
+    "icon": "🛁",
+    "description": "Лосьоны, скрабы, кремы для рук",
+    "image": "https://files.groznet.com/zaracosmet/categories/bodycare.jpg",
+    "count": 5
+  },
+  {
+    "slug": "perfume",
+    "title": "Парфюмерия",
+    "icon": "🌸",
+    "description": "Ароматы для женщин и мужчин",
+    "image": "https://files.groznet.com/zaracosmet/categories/perfume.jpg",
+    "count": 5
+  },
+  {
+    "slug": "nailcare",
+    "title": "Уход за ногтями",
+    "icon": "💅",
+    "description": "Лаки, покрытия, уход за кутикулой",
+    "image": "https://files.groznet.com/zaracosmet/categories/nailcare.jpg",
+    "count": 5
+  },
+  {
+    "slug": "accessories",
+    "title": "Инструменты и аксессуары",
+    "icon": "🖌️",
+    "description": "Кисти, спонжи, расчёски",
+    "image": "https://files.groznet.com/zaracosmet/categories/accessories.jpg",
+    "count": 5
+  },
+  {
+    "slug": "men",
+    "title": "Уход для мужчин",
+    "icon": "🧔",
+    "description": "Бритьё, уход за лицом и телом",
+    "image": "https://files.groznet.com/zaracosmet/categories/men.jpg",
+    "count": 5
+  },
+  {
+    "slug": "sun-protection",
+    "title": "Защита от солнца",
+    "icon": "☀️",
+    "description": "SPF-средства и уход после загара",
+    "image": "https://files.groznet.com/zaracosmet/categories/sun-protection.jpg",
+    "count": 5
+  },
+  {
+    "slug": "gift-sets",
+    "title": "Подарочные наборы",
+    "icon": "🎁",
+    "description": "Готовые подарки в красивой упаковке",
+    "image": "https://files.groznet.com/zaracosmet/categories/gift-sets.jpg",
+    "count": 5
+  }
+]

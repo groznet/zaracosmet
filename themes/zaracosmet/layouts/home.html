@@ -1,0 +1,28 @@
+{{ define "main" }}
+    <section id="hero-section" class="hero-pattern relative overflow-hidden py-16 md:py-24">
+        {{- partial "hero-bg.html" . }}
+        <div class="relative">
+            {{- partial "hero.html" . }}
+        </div>
+    </section>
+
+    <section id="popular-categories" class="py-16 bg-white">
+        {{- partial "popular-cats.html" . }}
+    </section>
+
+    <section id="popular-products" class="py-16 bg-gray-50">
+        {{- partial "featured-products.html" . }}
+    </section>
+
+    <section id="benefits-section" class="py-16 bg-white">
+        {{- partial "benefits.html" . }}
+    </section>
+
+    <section id="testimonials-section" class="testimonial-bg py-16">
+        {{- partial "testimonials.html" . }}
+    </section>
+
+    <section id="newsletter-section" class="newsletter-bg py-16 text-white">
+        {{- partial "newsletter.html" . }}
+    </section>
+{{ end }}

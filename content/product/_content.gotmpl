@@ -1,0 +1,16 @@
+{{/*
+  Content adapter: one page per product in /data/products.json → /product/{slug}/
+  Rendered by themes/zaracosmet/layouts/product/page.html
+*/}}
+{{ range hugo.Data.products }}
+  {{ $.AddPage (dict
+      "kind" "page"
+      "path" .slug
+      "title" .title
+      "params" (dict
+        "slug" .slug
+        "seo_title" (printf "%s — ZARA Cosmet" .title)
+        "seo_description" (printf "%s. Купить в Грозном: %s." .short_description .price_label)
+      )
+  ) }}
+{{ end }}

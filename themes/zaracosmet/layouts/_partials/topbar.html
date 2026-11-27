@@ -1,0 +1,13 @@
+{{- $s := hugo.Data.settings -}}
+<div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+    <div class="text-sm flex space-x-4">
+        <a href="/contact/" class="hover:text-primary transition"><i class="fas fa-map-marker-alt mr-1"></i> <span>{{ $s.address_short }}</span></a>
+        <a href="tel:{{ $s.phone_1 }}" class="hover:text-primary transition"><i class="fas fa-phone mr-1"></i> <span>{{ $s.phone_1_display }}</span></a>
+    </div>
+    <div class="flex items-center space-x-4 mt-2 md:mt-0">
+        <span class="text-xs text-gray-500"><i class="fas fa-clock mr-1"></i><span>{{ $s.hours }}</span></span>
+        <a href="{{ partial "wa-link.html" "" }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="text-green-600 hover:text-green-800 transition"><i class="fab fa-whatsapp"></i></a>
+        <a href="{{ $s.telegram }}" target="_blank" rel="noopener" aria-label="Telegram" class="text-blue-500 hover:text-blue-700 transition"><i class="fab fa-telegram"></i></a>
+        <a href="{{ $s.instagram }}" target="_blank" rel="noopener" aria-label="Instagram" class="text-pink-500 hover:text-pink-700 transition"><i class="fab fa-instagram"></i></a>
+    </div>
+</div>

@@ -1,0 +1,26 @@
+{{- $s := hugo.Data.settings -}}
+<div class="container mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold font-heading mb-4">Подпишитесь на рассылку</h2>
+        <p class="text-white/90 mb-8">Узнавайте первыми о новинках, специальных предложениях и скидках до 50%</p>
+
+        <!-- 152-ФЗ: form is visible but fully disabled; it never submits or collects data -->
+        <form class="max-w-2xl mx-auto" action="#" method="dialog" aria-disabled="true" novalidate>
+            <fieldset disabled class="flex flex-col sm:flex-row gap-4">
+                <label for="newsletter-email" class="sr-only">E-mail</label>
+                <input id="newsletter-email" disabled type="email" placeholder="Ваш e-mail" autocomplete="off" class="flex-grow px-4 py-3 rounded-lg focus:outline-none text-gray-800 disabled:bg-gray-100 disabled:cursor-not-allowed">
+                <button disabled type="submit" class="bg-gray-400 text-white font-bold px-6 py-3 rounded-lg cursor-not-allowed transition">Подписаться</button>
+            </fieldset>
+        </form>
+
+        <div class="text-sm text-muted mt-3 border border-muted/30 rounded-lg px-4 py-3">
+          Форма временно отключена. Данные не собираются и не обрабатываются
+          в соответствии с ФЗ-152 «О персональных данных».
+        </div>
+
+        <p class="text-white/70 text-sm mt-4">
+            Подробнее — в нашей
+            <a href="/privacy/" class="underline hover:text-white">Политике конфиденциальности</a>
+        </p>
+    </div>
+</div>

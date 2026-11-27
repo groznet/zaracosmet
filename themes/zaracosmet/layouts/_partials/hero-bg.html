@@ -1,0 +1,103 @@
+{{- /*
+  Decorative hero background (light, layered, fades to white at the bottom).
+  Colours via Tailwind tokens + currentColor. Motion: .hero-drift / .hero-twinkle in main.css
+  (disabled automatically under prefers-reduced-motion).
+*/ -}}
+<div class="absolute inset-0 pointer-events-none select-none" aria-hidden="true">
+    <svg class="w-full h-full" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" focusable="false">
+        <defs>
+            <filter id="hero-blur" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="70"/>
+            </filter>
+            <pattern id="hero-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.6" class="text-primary" fill="currentColor" fill-opacity=".22"/>
+            </pattern>
+            <radialGradient id="hero-dots-fade" cx=".5" cy=".55" r=".75">
+                <stop offset=".35" stop-color="black"/>
+                <stop offset="1" stop-color="white"/>
+            </radialGradient>
+            <mask id="hero-dots-mask">
+                <rect width="1440" height="720" fill="url(#hero-dots-fade)"/>
+            </mask>
+            <linearGradient id="hero-silk" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" class="text-secondary" stop-color="currentColor" stop-opacity="0"/>
+                <stop offset=".3" class="text-secondary" stop-color="currentColor" stop-opacity=".18"/>
+                <stop offset=".7" class="text-primary" stop-color="currentColor" stop-opacity=".2"/>
+                <stop offset="1" class="text-accent" stop-color="currentColor" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="hero-fade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset=".72" stop-color="white" stop-opacity="0"/>
+                <stop offset="1" stop-color="white" stop-opacity="1"/>
+            </linearGradient>
+            <path id="hero-sparkle" d="M0 -12 C1.6 -3.5 3.5 -1.6 12 0 C3.5 1.6 1.6 3.5 0 12 C-1.6 3.5 -3.5 1.6 -12 0 C-3.5 -1.6 -1.6 -3.5 0 -12Z"/>
+        </defs>
+
+        <!-- 1. Colour glows (soft gradient mesh) -->
+        <g filter="url(#hero-blur)">
+            <circle class="hero-drift text-primary" cx="260" cy="170" r="250" fill="currentColor" fill-opacity=".16"/>
+            <circle class="hero-drift text-secondary" style="animation-delay:-6s" cx="1180" cy="150" r="270" fill="currentColor" fill-opacity=".13"/>
+            <circle class="hero-drift text-accent" style="animation-delay:-12s" cx="1020" cy="560" r="210" fill="currentColor" fill-opacity=".14"/>
+            <circle class="hero-drift text-primary" style="animation-delay:-3s" cx="620" cy="620" r="230" fill="currentColor" fill-opacity=".09"/>
+        </g>
+
+        <!-- 2. Dot grid, fading toward the centre -->
+        <rect width="1440" height="720" fill="url(#hero-dots)" mask="url(#hero-dots-mask)"/>
+
+        <!-- 3. Rings around the hero image area -->
+        <g fill="none" class="text-primary" stroke="currentColor">
+            <circle cx="1060" cy="360" r="230" stroke-opacity=".10" stroke-width="1.5"/>
+            <circle cx="1060" cy="360" r="300" stroke-opacity=".08" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+            <circle cx="1060" cy="360" r="380" stroke-opacity=".06" stroke-width="1.5"/>
+        </g>
+        <g fill="none" class="text-secondary" stroke="currentColor">
+            <circle cx="120" cy="640" r="150" stroke-opacity=".07" stroke-width="1.5"/>
+            <circle cx="120" cy="640" r="210" stroke-opacity=".05" stroke-width="1.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+        </g>
+
+        <!-- 4. Silk ribbons -->
+        <g fill="none" stroke="url(#hero-silk)" stroke-linecap="round">
+            <path d="M-40 520 C 240 420, 420 640, 720 520 S 1180 380, 1480 470" stroke-width="2"/>
+            <path d="M-40 548 C 260 450, 440 668, 740 548 S 1200 410, 1480 500" stroke-width="1.2"/>
+            <path d="M-40 140 C 300 220, 520 40, 820 120 S 1220 230, 1480 150" stroke-width="1.4"/>
+        </g>
+
+        <!-- 5. Botanical sprigs -->
+        <g class="text-secondary" fill="currentColor" fill-opacity=".07">
+            <g transform="translate(70 230) rotate(-28)">
+                <rect x="-1.5" y="-150" width="3" height="300" rx="1.5"/>
+                <ellipse cx="-26" cy="-105" rx="28" ry="11" transform="rotate(-30 -26 -105)"/>
+                <ellipse cx="26" cy="-65" rx="28" ry="11" transform="rotate(30 26 -65)"/>
+                <ellipse cx="-26" cy="-25" rx="28" ry="11" transform="rotate(-30 -26 -25)"/>
+                <ellipse cx="26" cy="15" rx="28" ry="11" transform="rotate(30 26 15)"/>
+                <ellipse cx="-26" cy="55" rx="28" ry="11" transform="rotate(-30 -26 55)"/>
+                <ellipse cx="0" cy="-158" rx="11" ry="24"/>
+            </g>
+            <g transform="translate(1390 600) rotate(32)">
+                <rect x="-1.5" y="-130" width="3" height="260" rx="1.5"/>
+                <ellipse cx="24" cy="-85" rx="26" ry="10" transform="rotate(30 24 -85)"/>
+                <ellipse cx="-24" cy="-45" rx="26" ry="10" transform="rotate(-30 -24 -45)"/>
+                <ellipse cx="24" cy="-5" rx="26" ry="10" transform="rotate(30 24 -5)"/>
+                <ellipse cx="-24" cy="35" rx="26" ry="10" transform="rotate(-30 -24 35)"/>
+                <ellipse cx="0" cy="-138" rx="10" ry="22"/>
+            </g>
+        </g>
+
+        <!-- 6. Sparkles -->
+        <g class="text-primary" fill="currentColor">
+            <use href="#hero-sparkle" class="hero-twinkle" transform="translate(640 110) scale(1.1)" fill-opacity=".45"/>
+            <use href="#hero-sparkle" class="hero-twinkle" style="animation-delay:-1.2s" transform="translate(1320 260)" fill-opacity=".4"/>
+            <use href="#hero-sparkle" class="hero-twinkle" style="animation-delay:-2.4s" transform="translate(780 430) scale(.7)" fill-opacity=".4"/>
+            <use href="#hero-sparkle" class="hero-twinkle" style="animation-delay:-3.1s" transform="translate(210 420) scale(.8)" fill-opacity=".35"/>
+            <use href="#hero-sparkle" class="hero-twinkle" style="animation-delay:-.6s" transform="translate(860 70) scale(.6)" fill-opacity=".35"/>
+        </g>
+        <g class="text-accent" fill="currentColor" fill-opacity=".45">
+            <circle cx="700" cy="250" r="3"/>
+            <circle cx="1280" cy="120" r="2.5"/>
+            <circle cx="380" cy="80" r="2.5"/>
+            <circle cx="930" cy="640" r="3"/>
+        </g>
+
+        <!-- 7. Fade into the next (white) section -->
+        <rect width="1440" height="720" fill="url(#hero-fade)"/>
+    </svg>
+</div>

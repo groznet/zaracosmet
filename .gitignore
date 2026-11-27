@@ -1,0 +1,12 @@
+# Hugo build output
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Local backups
+/_backup/
+
+.DS_Store
+
+# Images prepared for upload to files.groznet.com
+/_upload/

@@ -1,0 +1,98 @@
+{{- $s := hugo.Data.settings -}}
+<div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Column 1 -->
+        <div>
+            <a href="/" aria-label="ZARA Cosmet — на главную" class="text-3xl font-bold font-serif text-pink-600 flex items-center">
+                {{ partial "logo-mark.html" "footer" }}
+                ZARA
+            </a>
+            <span class="hidden md:block text-xs pink-100 py-1 rounded">Косметика и уход</span>
+            <p class="text-gray-300 mb-4">
+                Интернет-магазин оригинальной косметики в Грозном. Работаем с розничными и оптовыми покупателями.
+            </p>
+            <div class="flex space-x-4">
+                <a href="{{ $s.instagram }}" target="_blank" rel="noopener" aria-label="Instagram" class="text-gray-300 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                <a href="{{ $s.telegram }}" target="_blank" rel="noopener" aria-label="Telegram" class="text-gray-300 hover:text-white transition"><i class="fab fa-telegram"></i></a>
+                <a href="{{ partial "wa-link.html" "" }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="text-gray-300 hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div>
+            <h3 class="text-xl font-bold font-heading mb-4">Каталог</h3>
+            <ul class="space-y-2">
+                <li><a href="/catalog/skincare/" class="text-gray-300 hover:text-white transition">Уход за кожей</a></li>
+                <li><a href="/catalog/makeup/" class="text-gray-300 hover:text-white transition">Макияж</a></li>
+                <li><a href="/catalog/haircare/" class="text-gray-300 hover:text-white transition">Уход за волосами</a></li>
+                <li><a href="/catalog/bodycare/" class="text-gray-300 hover:text-white transition">Уход за телом</a></li>
+                <li><a href="/catalog/perfume/" class="text-gray-300 hover:text-white transition">Парфюмерия</a></li>
+                <li><a href="/catalog/nailcare/" class="text-gray-300 hover:text-white transition">Уход за ногтями</a></li>
+                <li><a href="/catalog/accessories/" class="text-gray-300 hover:text-white transition">Инструменты и аксессуары</a></li>
+                <li><a href="/catalog/men/" class="text-gray-300 hover:text-white transition">Уход для мужчин</a></li>
+                <li><a href="/catalog/sun-protection/" class="text-gray-300 hover:text-white transition">Защита от солнца</a></li>
+                <li><a href="/catalog/gift-sets/" class="text-gray-300 hover:text-white transition">Подарочные наборы</a></li>
+                <li><a href="/catalog/" class="text-gray-300 hover:text-white transition">Весь каталог</a></li>
+                <li><a href="/brands/" class="text-gray-300 hover:text-white transition">Все бренды</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div>
+            <h3 class="text-xl font-bold font-heading mb-4">Информация</h3>
+            <ul class="space-y-2">
+                <li><a href="/about/" class="text-gray-300 hover:text-white transition">О компании</a></li>
+                <li><a href="/delivery/" class="text-gray-300 hover:text-white transition">Доставка и оплата</a></li>
+                <li><a href="/warranty/" class="text-gray-300 hover:text-white transition">Гарантия и возврат</a></li>
+                <li><a href="/faq/" class="text-gray-300 hover:text-white transition">Частые вопросы</a></li>
+                <li><a href="/blog/" class="text-gray-300 hover:text-white transition">Блог</a></li>
+                <li><a href="/contact/" class="text-gray-300 hover:text-white transition">Контакты</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div>
+            <h3 class="text-xl font-bold font-heading mb-4">Контакты</h3>
+            <ul class="space-y-3">
+                <li class="flex items-start">
+                    <i class="fas fa-map-marker-alt mt-1 mr-3 text-primary"></i>
+                    <span>{{ $s.address_full }}</span>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-phone mr-3 text-primary"></i>
+                    <a href="tel:{{ $s.phone_1 }}" class="hover:underline">{{ $s.phone_1_display }}</a>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-phone mr-3 text-primary"></i>
+                    <a href="tel:{{ $s.phone_2 }}" class="hover:underline">{{ $s.phone_2_display }}</a>
+                </li>
+                <li class="flex items-center">
+                    <i class="fab fa-whatsapp mr-3 text-primary"></i>
+                    <a href="{{ partial "wa-link.html" "" }}" target="_blank" rel="noopener" class="hover:underline">WhatsApp</a>
+                </li>
+                <li class="flex items-center">
+                    <i class="fab fa-telegram mr-3 text-primary"></i>
+                    <a href="{{ $s.telegram }}" target="_blank" rel="noopener" class="hover:underline">{{ $s.telegram_handle }}</a>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-envelope mr-3 text-primary"></i>
+                    <a href="mailto:{{ $s.email }}" class="hover:underline">{{ $s.email }}</a>
+                </li>
+                <li class="flex items-center">
+                    <i class="fas fa-clock mr-3 text-primary"></i>
+                    <span>{{ $s.hours_label }}</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-700 pt-8">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-400 text-sm mb-4 md:mb-0">© {{ now.Year }} ZARA Cosmet. Все права защищены.</p>
+            <div class="flex space-x-6">
+                <a href="/privacy/" class="text-gray-400 hover:text-white text-sm">Политика конфиденциальности (152-ФЗ)</a>
+                <a href="/terms/" class="text-gray-400 hover:text-white text-sm">Пользовательское соглашение</a>
+            </div>
+        </div>
+    </div>
+</div>

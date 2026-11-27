@@ -1,0 +1,33 @@
+{{- /*
+  Product card. Context: dict "p" <product map from data/products.json> "img" "h-56" (image height class).
+  NOTE: the catalog grid re-renders cards in the browser with ZARA.productCard() in assets/js/main.js —
+  keep both markups in sync.
+*/ -}}
+{{- $p := .p -}}
+{{- $img := .img | default "h-56" -}}
+{{- $url := printf "/product/%s/" $p.slug -}}
+<div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition duration-300 flex flex-col">
+    <a href="{{ $url }}" class="relative block bg-gray-50">
+        <img src="{{ $p.featured_image }}" alt="{{ $p.title }}" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/placeholder.svg'" class="w-full {{ $img }} object-cover">
+        {{- if or $p.featured $p.wholesale (not $p.in_stock) }}
+        <div class="absolute top-2 left-2 flex flex-wrap gap-1">
+            {{- if $p.featured }}<span class="bg-primary text-white text-xs font-medium px-2 py-1 rounded">Хит продаж</span>{{ end }}
+            {{- if $p.wholesale }}<span class="bg-secondary text-white text-xs font-medium px-2 py-1 rounded">Опт</span>{{ end }}
+            {{- if not $p.in_stock }}<span class="bg-gray-500 text-white text-xs font-medium px-2 py-1 rounded">Под заказ</span>{{ end }}
+        </div>
+        {{- end }}
+    </a>
+    <div class="p-4 flex flex-col flex-grow">
+        <span class="text-gray-500 text-xs">{{ $p.brand }}</span>
+        <h3 class="font-medium text-sm mt-1 h-10 overflow-hidden"><a href="{{ $url }}" class="hover:text-primary transition">{{ $p.title }}</a></h3>
+        {{- with $p.volume }}
+        <span class="text-gray-400 text-xs mt-1">{{ . }}</span>
+        {{- end }}
+        <div class="flex justify-between items-center gap-2 mt-auto pt-3">
+            <span class="font-bold text-lg whitespace-nowrap">{{ $p.price_label }}</span>
+            <a href="{{ partial "wa-link.html" $p.title }}" target="_blank" rel="noopener" class="bg-primary hover:bg-primary/90 text-white px-3 py-2 rounded-lg transition text-sm flex items-center whitespace-nowrap" aria-label="Заказать {{ $p.title }} через WhatsApp">
+                <i class="fab fa-whatsapp mr-1"></i> Заказать
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,17 @@
+{{/*
+  Content adapter: one page per category in /data/categories.json → /catalog/{slug}/
+  Rendered by themes/zaracosmet/layouts/catalog/page.html
+*/}}
+{{ range hugo.Data.categories }}
+  {{ $count := len (where hugo.Data.products "category" .slug) }}
+  {{ $.AddPage (dict
+      "kind" "page"
+      "path" .slug
+      "title" .title
+      "params" (dict
+        "category" .slug
+        "seo_title" (printf "%s — купить в Грозном | ZARA Cosmet" .title)
+        "seo_description" (printf "Купить %s в Грозном: %d товаров. Оригинальная продукция, гибкие цены, розница и опт." (lower .title) $count)
+      )
+  ) }}
+{{ end }}

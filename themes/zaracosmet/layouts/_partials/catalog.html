@@ -1,0 +1,166 @@
+{{- /*
+  Catalog body shared by /catalog/ (section.html) and /catalog/{slug}/ (page.html).
+  Context: dict "cat" <category map or nil>.
+  Server-renders categories, brands and the first page of products (SEO, no-JS);
+  Alpine catalogPage() in assets/js/main.js then handles filters, sorting and pagination.
+*/ -}}
+{{- $cat := .cat -}}
+{{- $all := hugo.Data.products -}}
+{{- $scope := $all -}}
+{{- if $cat }}{{ $scope = where $all "category" $cat.slug }}{{ end -}}
+{{- $brands := slice -}}
+{{- range $scope }}{{ $brands = $brands | append .brand }}{{ end -}}
+{{- $brands = $brands | uniq | sort -}}
+{{- $heading := "Каталог косметики" -}}
+{{- with $cat }}{{ $heading = .title }}{{ end -}}
+    <main x-data="catalogPage('{{ with $cat }}{{ .slug }}{{ end }}')">
+        <!-- Breadcrumbs -->
+        <div class="bg-gray-50 border-y border-gray-100">
+            <div class="container mx-auto px-4 py-3">
+                <nav aria-label="Хлебные крошки" class="flex items-center text-sm text-gray-500">
+                    <a href="/" class="hover:text-primary transition">Главная</a>
+                    <i class="fas fa-chevron-right mx-2 text-xs"></i>
+                    {{- if $cat }}
+                    <a href="/catalog/" class="hover:text-primary transition">Каталог</a>
+                    <i class="fas fa-chevron-right mx-2 text-xs"></i>
+                    {{- end }}
+                    <span class="text-primary font-medium">{{ $heading }}</span>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Page title + stats -->
+        <section class="py-8 bg-white" id="catalog-top">
+            <div class="container mx-auto px-4">
+                <h1 class="text-4xl md:text-5xl font-bold font-heading mb-2">{{ $heading }}</h1>
+                <p class="text-gray-600">
+                    {{- if $cat }}{{ $cat.description }}{{ else }}{{ len $all }} товаров: уход, макияж, парфюмерия и всё для красоты{{ end -}}
+                </p>
+            </div>
+        </section>
+
+        <!-- Main catalog area with sidebar and grid -->
+        <section class="pb-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row gap-8">
+                    <!-- FILTER SIDEBAR -->
+                    <button type="button" @click="openSidebar()" class="lg:hidden flex items-center gap-2 bg-primary text-white px-4 py-2 rounded-lg text-sm mb-4 self-start">
+                        <i class="fas fa-sliders-h"></i> Фильтры
+                        <span x-show="activeFilterCount" x-cloak class="bg-white text-primary text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center" x-text="activeFilterCount"></span>
+                    </button>
+
+                    <div x-show="sidebarOpen" x-cloak @click="closeSidebar()" class="fixed inset-0 bg-black/50 z-40 lg:hidden"></div>
+
+                    <aside @keydown.escape.window="closeSidebar()" :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'" class="fixed inset-y-0 left-0 z-50 w-80 max-w-[85vw] bg-white h-full transform -translate-x-full transition-transform duration-300 lg:transition-none lg:transform-none lg:static lg:w-1/4 xl:w-1/5 lg:h-auto lg:bg-transparent lg:z-auto">
+                        <div class="bg-gray-50 p-5 rounded-xl border border-gray-100 sticky top-28 max-h-screen overflow-y-auto lg:max-h-[calc(100vh-8rem)] filter-scroll h-full lg:h-auto">
+
+                            <div class="flex justify-between items-center mb-4">
+                                <h2 class="font-bold text-lg">Фильтры</h2>
+                                <div class="flex items-center gap-3">
+                                    <button type="button" @click="reset()" x-show="activeFilterCount" x-cloak class="text-sm text-primary hover:underline">Сбросить фильтры</button>
+                                    <button type="button" @click="closeSidebar()" aria-label="Закрыть фильтры" class="lg:hidden text-gray-500 hover:text-black text-xl">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <label for="catalog-q" class="font-semibold mb-2 flex items-center"><i class="fas fa-search text-primary mr-2 text-sm"></i> Поиск</label>
+                                <input id="catalog-q" type="search" x-model.debounce.250ms="q" placeholder="Название, бренд, метка" class="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-1 focus:ring-primary">
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2 flex items-center"><i class="fas fa-tags text-primary mr-2 text-sm"></i> Категории</h3>
+                                <ul class="space-y-2 text-sm">
+                                    <li><a href="/catalog/" class="flex justify-between transition {{ if not $cat }}text-primary font-medium{{ else }}hover:text-primary{{ end }}"><span>Все товары</span> <span class="text-gray-400">({{ len $all }})</span></a></li>
+                                    {{- range hugo.Data.categories }}
+                                    {{- $active := and $cat (eq $cat.slug .slug) }}
+                                    <li><a href="/catalog/{{ .slug }}/" class="flex justify-between transition {{ if $active }}text-primary font-medium{{ else }}hover:text-primary{{ end }}"><span>{{ .title }}</span> <span class="text-gray-400">({{ len (where $all "category" .slug) }})</span></a></li>
+                                    {{- end }}
+                                </ul>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2 flex items-center"><i class="fas fa-ruble-sign text-primary mr-2 text-sm"></i> Цена, ₽</h3>
+                                <div class="flex gap-2 items-center">
+                                    <input type="number" min="0" step="100" inputmode="numeric" x-model.debounce.300ms="min" placeholder="от" aria-label="Цена от" class="w-1/2 px-3 py-2 border border-gray-200 rounded-lg text-sm">
+                                    <span>—</span>
+                                    <input type="number" min="0" step="100" inputmode="numeric" x-model.debounce.300ms="max" placeholder="до" aria-label="Цена до" class="w-1/2 px-3 py-2 border border-gray-200 rounded-lg text-sm">
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2 flex items-center"><i class="fas fa-copyright text-primary mr-2 text-sm"></i> Бренды</h3>
+                                <div class="space-y-2 max-h-40 overflow-y-auto pr-1 text-sm">
+                                    {{- range $brands }}
+                                    <label class="flex items-center"><input type="checkbox" value="{{ . }}" x-model="brands" class="rounded text-primary mr-2"> <span>{{ . }} ({{ len (where $scope "brand" .) }})</span></label>
+                                    {{- end }}
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2">Наличие и опт</h3>
+                                <label class="flex items-center text-sm mb-2"><input type="checkbox" x-model="inStock" class="rounded mr-2 text-primary"> Только в наличии</label>
+                                <label class="flex items-center text-sm"><input type="checkbox" x-model="wholesale" class="rounded mr-2 text-primary"> Оптовые товары</label>
+                            </div>
+
+                            <button type="button" @click="closeSidebar()" class="lg:hidden w-full bg-primary text-white py-2 rounded-lg hover:bg-primary/90 transition text-sm">
+                                Показать <span x-text="filtered.length">{{ len $scope }}</span> <span x-text="foundLabel">товаров</span>
+                            </button>
+                        </div>
+                    </aside>
+
+                    <!-- PRODUCT GRID + SORTING -->
+                    <div class="lg:w-3/4 xl:w-4/5">
+                        <!-- Wholesale banner -->
+                        <div class="mb-6 bg-gradient-to-r from-pink-50 to-purple-50 rounded-xl px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <p class="text-sm text-gray-700"><i class="fas fa-boxes text-secondary mr-2"></i><strong>Оптовым покупателям</strong> — специальные цены. Напишите нам, чтобы получить оптовый прайс.</p>
+                            <a href="{{ partial "wa-link.html" "" }}" target="_blank" rel="noopener" class="text-sm text-primary font-medium hover:underline whitespace-nowrap"><i class="fab fa-whatsapp mr-1"></i> Написать</a>
+                        </div>
+
+                        <!-- Top bar with sort -->
+                        <div class="flex flex-wrap justify-between items-center gap-3 mb-6">
+                            <p class="text-gray-500 text-sm" aria-live="polite">Найдено <span class="font-bold text-dark" x-text="filtered.length">{{ len $scope }}</span> <span x-text="foundLabel">товаров</span></p>
+                            <div class="flex items-center gap-3">
+                                <label for="catalog-sort" class="text-sm text-gray-500 hidden sm:inline">Сортировка:</label>
+                                <select id="catalog-sort" x-model="sort" class="border border-gray-200 rounded-lg px-4 py-2 text-sm bg-white focus:outline-none focus:ring-1 focus:ring-primary">
+                                    <option value="popular">по популярности</option>
+                                    <option value="price-asc">по цене (сначала дешёвые)</option>
+                                    <option value="price-desc">по цене (сначала дорогие)</option>
+                                    <option value="name">по названию (А–Я)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- States -->
+                        <p x-show="error" x-cloak class="text-center text-gray-500 py-16" x-text="error"></p>
+                        <div x-show="!loading && !error && !filtered.length" x-cloak class="text-center py-16">
+                            <p class="text-gray-500 mb-4">По выбранным фильтрам ничего не найдено.</p>
+                            <button type="button" @click="reset()" class="bg-primary/10 text-primary px-6 py-2 rounded-lg text-sm hover:bg-primary/20 transition">Сбросить фильтры</button>
+                        </div>
+
+                        <!-- Products grid: first page rendered by Hugo, then re-rendered by Alpine once data loads -->
+                        <div x-effect="if (!loading) $el.innerHTML = gridHtml" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                            {{- range first 24 $scope }}
+                            {{ partial "product-card.html" (dict "p" .) }}
+                            {{- end }}
+                        </div>
+
+                        <!-- Pagination (24 per page) -->
+                        <div x-show="totalPages > 1" x-cloak class="flex justify-center mt-12">
+                            <nav aria-label="Страницы" class="flex items-center gap-1">
+                                <button type="button" @click="goTo(currentPage - 1)" :disabled="currentPage === 1" aria-label="Предыдущая страница" class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 text-gray-500 hover:bg-primary hover:text-white transition disabled:opacity-40 disabled:pointer-events-none"><i class="fas fa-chevron-left"></i></button>
+                                <template x-for="(n, i) in pageNumbers" :key="i">
+                                    <span>
+                                        <span x-show="n === '…'" class="w-10 h-10 flex items-center justify-center">…</span>
+                                        <button type="button" x-show="n !== '…'" @click="goTo(n)" x-text="n" :aria-current="n === currentPage ? 'page' : null" :class="n === currentPage ? 'bg-primary text-white' : 'border border-gray-200 hover:bg-primary/10'" class="w-10 h-10 flex items-center justify-center rounded-lg transition"></button>
+                                    </span>
+                                </template>
+                                <button type="button" @click="goTo(currentPage + 1)" :disabled="currentPage === totalPages" aria-label="Следующая страница" class="w-10 h-10 flex items-center justify-center rounded-lg border border-gray-200 text-gray-500 hover:bg-primary hover:text-white transition disabled:opacity-40 disabled:pointer-events-none"><i class="fas fa-chevron-right"></i></button>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>

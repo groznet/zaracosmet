@@ -1,0 +1,6 @@
+{{- /* /catalog/{slug}/ — one category (pages come from content/catalog/_content.gotmpl) */ -}}
+{{ define "head" }}{{ partial "catalog-head.html" . }}{{ end }}
+{{ define "main" }}
+{{- $cat := index (where hugo.Data.categories "slug" .Params.category) 0 -}}
+{{ partial "catalog.html" (dict "cat" $cat) }}
+{{ end }}

@@ -1,0 +1,21 @@
+    <style>
+        /* blog card hover effect */
+        .blog-card:hover .blog-img {
+            transform: scale(1.03);
+        }
+        .blog-img {
+            transition: transform 0.5s ease;
+        }
+    </style>
+    <style type="text/tailwindcss">
+        /* Article body (Markdown) — Tailwind tokens only */
+        .post-content h2 { @apply text-2xl font-bold font-heading mt-10 mb-4 text-dark; }
+        .post-content h3 { @apply text-xl font-bold font-heading mt-8 mb-3 text-dark; }
+        .post-content p { @apply mb-4 leading-relaxed text-gray-700; }
+        .post-content ul { @apply list-disc pl-6 mb-4 space-y-2 text-gray-700; }
+        .post-content ol { @apply list-decimal pl-6 mb-4 space-y-2 text-gray-700; }
+        .post-content strong { @apply font-semibold text-dark; }
+        .post-content a { @apply text-primary underline; }
+        .post-content hr { @apply my-10 border-gray-200; }
+        .post-content hr + p { @apply bg-gradient-to-r from-pink-50 to-purple-50 rounded-xl px-5 py-4 text-gray-800; }
+    </style>

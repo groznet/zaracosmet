@@ -1,0 +1,203 @@
+{{- /* /product/{slug}/ — pages come from content/product/_content.gotmpl; data from data/products.json */ -}}
+{{ define "head" }}{{ partial "catalog-head.html" . }}{{ end }}
+{{ define "main" }}
+{{- $all := hugo.Data.products -}}
+{{- $p := index (where $all "slug" .Params.slug) 0 -}}
+{{- $cat := index (where hugo.Data.categories "slug" $p.category) 0 -}}
+{{- $gallery := slice $p.featured_image -}}
+{{- range $p.images }}{{ $gallery = $gallery | append . }}{{ end -}}
+{{- $gallery = $gallery | uniq -}}
+{{- $related := where (where $all "category" $p.category) "slug" "ne" $p.slug -}}
+{{- if lt (len $related) 4 }}{{ $related = $related | append (where (where $all "category" "ne" $p.category) "featured" true) }}{{ end -}}
+{{- $brands := slice -}}
+{{- range $all }}{{ $brands = $brands | append .brand }}{{ end -}}
+{{- $brands = $brands | uniq | sort }}
+    <main>
+        <!-- Breadcrumbs: Главная → {Category} → {Product} -->
+        <div class="bg-gray-50 border-y border-gray-100">
+            <div class="container mx-auto px-4 py-3">
+                <nav aria-label="Хлебные крошки" class="flex items-center text-sm text-gray-500 flex-wrap gap-y-1">
+                    <a href="/" class="hover:text-primary transition">Главная</a>
+                    <i class="fas fa-chevron-right mx-2 text-xs"></i>
+                    <a href="/catalog/{{ $cat.slug }}/" class="hover:text-primary transition">{{ $cat.title }}</a>
+                    <i class="fas fa-chevron-right mx-2 text-xs"></i>
+                    <span class="text-primary font-medium truncate max-w-[200px] sm:max-w-none">{{ $p.title }}</span>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Main Product Section with Sidebar -->
+        <section class="py-8 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row gap-8" x-data="productFilters('{{ $cat.slug }}')">
+
+                    <!-- FILTER SIDEBAR (filters are applied on the category page) -->
+                    <button type="button" @click="openSidebar()" class="lg:hidden flex items-center gap-2 bg-primary text-white px-4 py-2 rounded-lg text-sm mb-4 self-start">
+                        <i class="fas fa-sliders-h"></i> Фильтры
+                    </button>
+
+                    <div x-show="sidebarOpen" x-cloak @click="closeSidebar()" class="fixed inset-0 bg-black/50 z-40 lg:hidden"></div>
+
+                    <aside @keydown.escape.window="closeSidebar()" :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'" class="fixed inset-y-0 left-0 z-50 w-80 max-w-[85vw] bg-white h-full transform -translate-x-full transition-transform duration-300 lg:transition-none lg:transform-none lg:static lg:w-1/4 xl:w-1/5 lg:h-auto lg:bg-transparent lg:z-auto">
+                        <div class="bg-gray-50 p-5 rounded-xl border border-gray-100 sticky top-28 max-h-screen overflow-y-auto lg:max-h-[calc(100vh-8rem)] filter-scroll h-full lg:h-auto">
+                            <div class="flex justify-between items-center mb-4">
+                                <h2 class="font-bold text-lg">Фильтры</h2>
+                                <div class="flex items-center gap-3">
+                                    <button type="button" @click="resetFilters()" class="text-sm text-primary hover:underline">Сбросить</button>
+                                    <button type="button" @click="closeSidebar()" aria-label="Закрыть фильтры" class="lg:hidden text-gray-500 hover:text-black text-xl">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2 flex items-center"><i class="fas fa-tags text-primary mr-2 text-sm"></i> Категории</h3>
+                                <ul class="space-y-2 text-sm">
+                                    {{- range hugo.Data.categories }}
+                                    <li><a href="/catalog/{{ .slug }}/" class="flex justify-between transition {{ if eq .slug $cat.slug }}text-primary font-medium{{ else }}hover:text-primary{{ end }}"><span>{{ .title }}</span> <span class="text-gray-400">({{ len (where $all "category" .slug) }})</span></a></li>
+                                    {{- end }}
+                                </ul>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2 flex items-center"><i class="fas fa-ruble-sign text-primary mr-2 text-sm"></i> Цена, ₽</h3>
+                                <div class="flex gap-2 items-center">
+                                    <input type="number" min="0" step="100" inputmode="numeric" x-model="min" placeholder="от" aria-label="Цена от" class="w-1/2 px-3 py-2 border border-gray-200 rounded-lg text-sm">
+                                    <span>—</span>
+                                    <input type="number" min="0" step="100" inputmode="numeric" x-model="max" placeholder="до" aria-label="Цена до" class="w-1/2 px-3 py-2 border border-gray-200 rounded-lg text-sm">
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2 flex items-center"><i class="fas fa-copyright text-primary mr-2 text-sm"></i> Бренды</h3>
+                                <div class="space-y-2 max-h-40 overflow-y-auto pr-1 text-sm">
+                                    {{- range $brands }}
+                                    <label class="flex items-center"><input type="checkbox" value="{{ . }}" x-model="brands" class="rounded text-primary mr-2"> <span>{{ . }} ({{ len (where $all "brand" .) }})</span></label>
+                                    {{- end }}
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="font-semibold mb-2">Наличие и опт</h3>
+                                <label class="flex items-center text-sm mb-2"><input type="checkbox" x-model="inStock" class="rounded mr-2 text-primary"> Только в наличии</label>
+                                <label class="flex items-center text-sm"><input type="checkbox" x-model="wholesale" class="rounded mr-2 text-primary"> Оптовые товары</label>
+                            </div>
+
+                            <button type="button" @click="applyFilters()" class="w-full bg-primary text-white py-2 rounded-lg hover:bg-primary/90 transition text-sm">Применить фильтры</button>
+                        </div>
+                    </aside>
+
+                    <!-- PRODUCT DETAILS DISPLAY AREA -->
+                    <div class="lg:w-3/4 xl:w-4/5">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+
+                            <!-- Media Gallery -->
+                            <div x-data="{ active: 0 }">
+                                <div class="relative rounded-2xl overflow-hidden border border-gray-100 mb-4 bg-gray-50">
+                                    <img x-ref="main" src="{{ index $gallery 0 }}" alt="{{ $p.title }}" onerror="this.onerror=null;this.src='/assets/images/placeholder.svg'" class="w-full h-96 sm:h-[450px] object-cover">
+                                    {{- if or $p.featured $p.wholesale }}
+                                    <div class="absolute top-3 left-3 flex flex-wrap gap-1">
+                                        {{- if $p.featured }}<span class="bg-primary text-white text-xs px-2.5 py-1 rounded-md font-semibold">Хит продаж</span>{{ end }}
+                                        {{- if $p.wholesale }}<span class="bg-secondary text-white text-xs px-2.5 py-1 rounded-md font-semibold">Опт</span>{{ end }}
+                                    </div>
+                                    {{- end }}
+                                </div>
+                                {{- if gt (len $gallery) 1 }}
+                                <div class="grid grid-cols-4 gap-3">
+                                    {{- range $i, $src := $gallery }}
+                                    <button type="button" @click="active = {{ $i }}; $refs.main.onerror = null; $refs.main.src = $el.dataset.src" data-src="{{ $src }}" aria-label="Фото {{ add $i 1 }}" :aria-pressed="active === {{ $i }}" :class="active === {{ $i }} ? 'border-2 border-primary' : 'border border-gray-200 hover:border-primary'" class="rounded-xl overflow-hidden h-20 bg-gray-50 transition focus:outline-none focus:ring-2 focus:ring-primary/40">
+                                        <img src="{{ $src }}" alt="" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/placeholder.svg'" class="w-full h-full object-cover">
+                                    </button>
+                                    {{- end }}
+                                </div>
+                                {{- end }}
+                            </div>
+
+                            <!-- Product Info -->
+                            <div class="flex flex-col justify-between">
+                                <div>
+                                    <div class="flex justify-between items-center mb-2">
+                                        <a href="/catalog/?brand={{ $p.brand | urlquery }}" class="text-sm font-semibold text-primary uppercase tracking-wider">{{ $p.brand }}</a>
+                                        {{- if $p.in_stock }}
+                                        <span class="text-xs text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full font-medium"><i class="fas fa-check mr-1"></i> В наличии</span>
+                                        {{- else }}
+                                        <span class="text-xs text-amber-700 bg-amber-50 px-2.5 py-1 rounded-full font-medium"><i class="fas fa-clock mr-1"></i> Под заказ</span>
+                                        {{- end }}
+                                    </div>
+                                    <h1 class="text-2xl sm:text-3xl font-bold font-heading mb-3 leading-tight">{{ $p.title }}</h1>
+
+                                    <div class="p-4 bg-gray-50 rounded-xl mb-6">
+                                        <div class="flex items-baseline gap-3 flex-wrap">
+                                            <span class="text-3xl font-bold text-dark">{{ $p.price_label }}</span>
+                                            {{- with $p.volume }}
+                                            <span class="text-gray-500 text-sm">{{ . }}</span>
+                                            {{- end }}
+                                        </div>
+                                        {{- if $p.wholesale }}
+                                        <p class="text-xs text-secondary mt-2"><i class="fas fa-boxes mr-1"></i> Доступно оптом — оптовую цену уточняйте в WhatsApp</p>
+                                        {{- end }}
+                                    </div>
+
+                                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">{{ $p.short_description }}</p>
+
+                                    <!-- Actions: order via messengers (no cart) -->
+                                    <div class="flex flex-col sm:flex-row gap-3 mb-6">
+                                        <a href="{{ partial "wa-link.html" $p.title }}" target="_blank" rel="noopener" class="flex-1 bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-lg transition flex items-center justify-center gap-2 shadow-md">
+                                            <i class="fab fa-whatsapp text-lg"></i> Заказать через WhatsApp
+                                        </a>
+                                        <a href="{{ hugo.Data.settings.telegram }}" target="_blank" rel="noopener" class="flex-1 border-2 border-primary text-primary hover:bg-primary/10 font-medium py-3 px-6 rounded-lg transition flex items-center justify-center gap-2">
+                                            <i class="fab fa-telegram text-lg"></i> Написать в Telegram
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- Features Banner -->
+                                <div class="grid grid-cols-2 gap-3 pt-6 border-t border-gray-100 text-xs text-gray-600">
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-truck text-primary text-base"></i> Доставка по Грозному и России
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <i class="fas fa-shield-alt text-primary text-base"></i> 100% Оригинальная продукция
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Full description (accordion) + tags -->
+                        <details open class="mt-8 border-t border-gray-100 pt-8 group">
+                            <summary class="list-none cursor-pointer border-b border-gray-200 mb-6">
+                                <span class="pb-3 border-b-2 border-primary text-primary text-sm font-semibold inline-flex items-center gap-2">
+                                    Описание <i class="fas fa-chevron-down text-xs transition-transform group-open:rotate-180"></i>
+                                </span>
+                            </summary>
+                            <div class="text-sm text-gray-600 space-y-4 leading-relaxed max-w-3xl">
+                                <p>{{ $p.description }}</p>
+                                {{- with $p.tags }}
+                                <div class="flex flex-wrap gap-2 pt-2">
+                                    {{- range . }}
+                                    <a href="/catalog/?q={{ . | urlquery }}" class="text-xs bg-gray-100 px-3 py-1 rounded-full text-gray-600 hover:bg-primary/10 hover:text-primary transition">#{{ . }}</a>
+                                    {{- end }}
+                                </div>
+                                {{- end }}
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products Section -->
+        {{- with first 4 $related }}
+        <section class="py-12 bg-gray-50 border-t border-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-2xl font-bold font-heading mb-6">Похожие товары</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5">
+                    {{- range . }}
+                    {{ partial "product-card.html" (dict "p" . "img" "h-48") }}
+                    {{- end }}
+                </div>
+            </div>
+        </section>
+        {{- end }}
+    </main>
+{{ end }}

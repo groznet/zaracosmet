@@ -1,0 +1,3 @@
+{{- /* /catalog/ — all products */ -}}
+{{ define "head" }}{{ partial "catalog-head.html" . }}{{ end }}
+{{ define "main" }}{{ partial "catalog.html" (dict "cat" nil) }}{{ end }}

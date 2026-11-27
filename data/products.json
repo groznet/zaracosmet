@@ -1,0 +1,1241 @@
+[
+  {
+    "slug": "loreal-revitalift-day-cream",
+    "title": "L'Oreal Revitalift дневной крем против морщин",
+    "brand": "L'Oreal",
+    "category": "skincare",
+    "price": 1290,
+    "price_label": "1 290 ₽",
+    "wholesale": true,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Дневной крем с про-ретинолом для упругости и гладкости кожи",
+    "description": "Дневной крем с про-ретинолом для упругости и гладкости кожи. Средство подходит для ежедневного ухода и хорошо сочетается с другими продуктами вашей рутины. Оригинальная продукция L'Oreal — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loreal-revitalift-day-cream/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loreal-revitalift-day-cream/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-revitalift-day-cream/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-revitalift-day-cream/2.jpg"
+    ],
+    "tags": [
+      "крем",
+      "лицо",
+      "антивозрастной"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "garnier-micellar-water",
+    "title": "Garnier Мицеллярная вода 3 в 1",
+    "brand": "Garnier",
+    "category": "skincare",
+    "price": 490,
+    "price_label": "490 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Мягко очищает кожу и удаляет макияж без смывания",
+    "description": "Мягко очищает кожу и удаляет макияж без смывания. Средство подходит для ежедневного ухода и хорошо сочетается с другими продуктами вашей рутины. Оригинальная продукция Garnier — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/garnier-micellar-water/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/garnier-micellar-water/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/garnier-micellar-water/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/garnier-micellar-water/2.jpg"
+    ],
+    "tags": [
+      "очищение",
+      "мицеллярная вода",
+      "демакияж"
+    ],
+    "volume": "400 мл"
+  },
+  {
+    "slug": "estee-lauder-advanced-night-repair",
+    "title": "Estée Lauder Advanced Night Repair сыворотка",
+    "brand": "Estée Lauder",
+    "category": "skincare",
+    "price": 8990,
+    "price_label": "8 990 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Ночная восстанавливающая сыворотка для сияния кожи",
+    "description": "Ночная восстанавливающая сыворотка для сияния кожи. Средство подходит для ежедневного ухода и хорошо сочетается с другими продуктами вашей рутины. Оригинальная продукция Estée Lauder — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/estee-lauder-advanced-night-repair/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/estee-lauder-advanced-night-repair/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/estee-lauder-advanced-night-repair/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/estee-lauder-advanced-night-repair/2.jpg"
+    ],
+    "tags": [
+      "сыворотка",
+      "лицо",
+      "ночной уход"
+    ],
+    "volume": "30 мл"
+  },
+  {
+    "slug": "nivea-soft-cream",
+    "title": "Nivea Soft увлажняющий крем",
+    "brand": "Nivea",
+    "category": "skincare",
+    "price": 390,
+    "price_label": "390 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Лёгкий универсальный крем для лица, рук и тела",
+    "description": "Лёгкий универсальный крем для лица, рук и тела. Средство подходит для ежедневного ухода и хорошо сочетается с другими продуктами вашей рутины. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-soft-cream/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-soft-cream/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-soft-cream/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-soft-cream/2.jpg"
+    ],
+    "tags": [
+      "крем",
+      "увлажнение"
+    ],
+    "volume": "200 мл"
+  },
+  {
+    "slug": "loccitane-shea-face-cream",
+    "title": "L'Occitane Крем для лица с маслом ши",
+    "brand": "L'Occitane",
+    "category": "skincare",
+    "price": 3490,
+    "price_label": "3 490 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Питательный крем для сухой и чувствительной кожи",
+    "description": "Питательный крем для сухой и чувствительной кожи. Средство подходит для ежедневного ухода и хорошо сочетается с другими продуктами вашей рутины. Оригинальная продукция L'Occitane — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loccitane-shea-face-cream/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-face-cream/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-face-cream/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-face-cream/2.jpg"
+    ],
+    "tags": [
+      "крем",
+      "лицо",
+      "питание",
+      "ши"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "maybelline-lash-sensational",
+    "title": "Maybelline Тушь Lash Sensational",
+    "brand": "Maybelline",
+    "category": "makeup",
+    "price": 790,
+    "price_label": "790 ₽",
+    "wholesale": true,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Тушь для веерного объёма и разделения ресниц",
+    "description": "Тушь для веерного объёма и разделения ресниц. Стойкая формула сохраняет макияж свежим в течение всего дня. Оригинальная продукция Maybelline — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/maybelline-lash-sensational/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/maybelline-lash-sensational/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/maybelline-lash-sensational/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/maybelline-lash-sensational/2.jpg"
+    ],
+    "tags": [
+      "тушь",
+      "глаза",
+      "объём"
+    ],
+    "volume": "9,5 мл"
+  },
+  {
+    "slug": "maybelline-superstay-matte-ink",
+    "title": "Maybelline Помада SuperStay Matte Ink",
+    "brand": "Maybelline",
+    "category": "makeup",
+    "price": 890,
+    "price_label": "890 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Жидкая матовая помада со стойкостью до 16 часов",
+    "description": "Жидкая матовая помада со стойкостью до 16 часов. Стойкая формула сохраняет макияж свежим в течение всего дня. Оригинальная продукция Maybelline — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/maybelline-superstay-matte-ink/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/maybelline-superstay-matte-ink/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/maybelline-superstay-matte-ink/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/maybelline-superstay-matte-ink/2.jpg"
+    ],
+    "tags": [
+      "помада",
+      "губы",
+      "матовая"
+    ],
+    "volume": "5 мл"
+  },
+  {
+    "slug": "dior-forever-foundation",
+    "title": "Dior Forever тональный крем",
+    "brand": "Dior",
+    "category": "makeup",
+    "price": 5490,
+    "price_label": "5 490 ₽",
+    "wholesale": false,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Стойкий тональный крем с матовым финишем",
+    "description": "Стойкий тональный крем с матовым финишем. Стойкая формула сохраняет макияж свежим в течение всего дня. Оригинальная продукция Dior — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/dior-forever-foundation/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/dior-forever-foundation/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-forever-foundation/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-forever-foundation/2.jpg"
+    ],
+    "tags": [
+      "тональный крем",
+      "лицо"
+    ],
+    "volume": "30 мл"
+  },
+  {
+    "slug": "chanel-rouge-coco",
+    "title": "Chanel Rouge Coco помада",
+    "brand": "Chanel",
+    "category": "makeup",
+    "price": 4290,
+    "price_label": "4 290 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Увлажняющая помада с насыщенным цветом",
+    "description": "Увлажняющая помада с насыщенным цветом. Стойкая формула сохраняет макияж свежим в течение всего дня. Оригинальная продукция Chanel — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/chanel-rouge-coco/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/chanel-rouge-coco/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/chanel-rouge-coco/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/chanel-rouge-coco/2.jpg"
+    ],
+    "tags": [
+      "помада",
+      "губы"
+    ],
+    "volume": "3,5 г"
+  },
+  {
+    "slug": "loreal-infaillible-powder",
+    "title": "L'Oreal Infaillible компактная пудра",
+    "brand": "L'Oreal",
+    "category": "makeup",
+    "price": 1190,
+    "price_label": "1 190 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Матирующая пудра для безупречного тона до 24 часов",
+    "description": "Матирующая пудра для безупречного тона до 24 часов. Стойкая формула сохраняет макияж свежим в течение всего дня. Оригинальная продукция L'Oreal — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loreal-infaillible-powder/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loreal-infaillible-powder/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-infaillible-powder/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-infaillible-powder/2.jpg"
+    ],
+    "tags": [
+      "пудра",
+      "лицо",
+      "матирование"
+    ],
+    "volume": "9 г"
+  },
+  {
+    "slug": "ollin-shampoo-moisture",
+    "title": "Ollin Шампунь увлажняющий",
+    "brand": "Ollin",
+    "category": "haircare",
+    "price": 850,
+    "price_label": "850 ₽",
+    "wholesale": true,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Шампунь для глубокого увлажнения сухих волос",
+    "description": "Шампунь для глубокого увлажнения сухих волос. Профессиональный уход для салонного результата в домашних условиях. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-shampoo-moisture/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-shampoo-moisture/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-shampoo-moisture/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-shampoo-moisture/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "увлажнение",
+      "шампунь"
+    ],
+    "volume": "250 мл"
+  },
+  {
+    "slug": "ollin-conditioner-moisture",
+    "title": "Ollin Кондиционер увлажняющий",
+    "brand": "Ollin",
+    "category": "haircare",
+    "price": 850,
+    "price_label": "850 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Кондиционер для мягкости и лёгкого расчёсывания",
+    "description": "Кондиционер для мягкости и лёгкого расчёсывания. Профессиональный уход для салонного результата в домашних условиях. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-conditioner-moisture/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-conditioner-moisture/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-conditioner-moisture/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-conditioner-moisture/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "увлажнение",
+      "кондиционер"
+    ],
+    "volume": "250 мл"
+  },
+  {
+    "slug": "ollin-mask-keratin",
+    "title": "Ollin Маска для волос с кератином",
+    "brand": "Ollin",
+    "category": "haircare",
+    "price": 1150,
+    "price_label": "1 150 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Восстанавливающая маска для повреждённых волос",
+    "description": "Восстанавливающая маска для повреждённых волос. Профессиональный уход для салонного результата в домашних условиях. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-mask-keratin/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-mask-keratin/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-mask-keratin/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-mask-keratin/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "маска",
+      "кератин",
+      "восстановление"
+    ],
+    "volume": "300 мл"
+  },
+  {
+    "slug": "ollin-argan-oil",
+    "title": "Ollin Масло арганы для волос",
+    "brand": "Ollin",
+    "category": "haircare",
+    "price": 990,
+    "price_label": "990 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Несмываемое масло для блеска и защиты кончиков",
+    "description": "Несмываемое масло для блеска и защиты кончиков. Профессиональный уход для салонного результата в домашних условиях. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-argan-oil/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-argan-oil/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-argan-oil/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-argan-oil/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "масло",
+      "аргана"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "ollin-thermal-spray",
+    "title": "Ollin Термозащитный спрей",
+    "brand": "Ollin",
+    "category": "haircare",
+    "price": 780,
+    "price_label": "780 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Защищает волосы при укладке до 230 °C",
+    "description": "Защищает волосы при укладке до 230 °C. Профессиональный уход для салонного результата в домашних условиях. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-thermal-spray/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-thermal-spray/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-thermal-spray/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-thermal-spray/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "термозащита",
+      "стайлинг"
+    ],
+    "volume": "250 мл"
+  },
+  {
+    "slug": "nivea-body-milk",
+    "title": "Nivea Молочко для тела увлажняющее",
+    "brand": "Nivea",
+    "category": "bodycare",
+    "price": 490,
+    "price_label": "490 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Интенсивное увлажнение сухой кожи на 48 часов",
+    "description": "Интенсивное увлажнение сухой кожи на 48 часов. Бережно ухаживает за кожей тела и оставляет приятный аромат. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-body-milk/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-body-milk/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-body-milk/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-body-milk/2.jpg"
+    ],
+    "tags": [
+      "тело",
+      "молочко",
+      "увлажнение"
+    ],
+    "volume": "400 мл"
+  },
+  {
+    "slug": "loccitane-almond-shower-oil",
+    "title": "L'Occitane Масло для душа «Миндаль»",
+    "brand": "L'Occitane",
+    "category": "bodycare",
+    "price": 2290,
+    "price_label": "2 290 ₽",
+    "wholesale": false,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Масло для душа, превращающееся в нежную пенку",
+    "description": "Масло для душа, превращающееся в нежную пенку. Бережно ухаживает за кожей тела и оставляет приятный аромат. Оригинальная продукция L'Occitane — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loccitane-almond-shower-oil/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loccitane-almond-shower-oil/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-almond-shower-oil/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-almond-shower-oil/2.jpg"
+    ],
+    "tags": [
+      "тело",
+      "душ",
+      "миндаль"
+    ],
+    "volume": "250 мл"
+  },
+  {
+    "slug": "nivea-hand-cream",
+    "title": "Nivea Крем для рук «Интенсивный уход»",
+    "brand": "Nivea",
+    "category": "bodycare",
+    "price": 290,
+    "price_label": "290 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Питательный крем для сухой кожи рук",
+    "description": "Питательный крем для сухой кожи рук. Бережно ухаживает за кожей тела и оставляет приятный аромат. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-hand-cream/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-hand-cream/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-hand-cream/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-hand-cream/2.jpg"
+    ],
+    "tags": [
+      "руки",
+      "крем"
+    ],
+    "volume": "75 мл"
+  },
+  {
+    "slug": "loccitane-shea-hand-cream",
+    "title": "L'Occitane Крем для рук с маслом ши",
+    "brand": "L'Occitane",
+    "category": "bodycare",
+    "price": 1490,
+    "price_label": "1 490 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Культовый крем для рук с 20 % масла ши",
+    "description": "Культовый крем для рук с 20 % масла ши. Бережно ухаживает за кожей тела и оставляет приятный аромат. Оригинальная продукция L'Occitane — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loccitane-shea-hand-cream/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-hand-cream/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-hand-cream/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-hand-cream/2.jpg"
+    ],
+    "tags": [
+      "руки",
+      "крем",
+      "ши"
+    ],
+    "volume": "30 мл"
+  },
+  {
+    "slug": "organic-shop-coffee-scrub",
+    "title": "Organic Shop Кофейный скраб для тела",
+    "brand": "Organic Shop",
+    "category": "bodycare",
+    "price": 390,
+    "price_label": "390 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Скраб с молотым кофе для гладкой и упругой кожи",
+    "description": "Скраб с молотым кофе для гладкой и упругой кожи. Бережно ухаживает за кожей тела и оставляет приятный аромат. Оригинальная продукция Organic Shop — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/organic-shop-coffee-scrub/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/organic-shop-coffee-scrub/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/organic-shop-coffee-scrub/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/organic-shop-coffee-scrub/2.jpg"
+    ],
+    "tags": [
+      "тело",
+      "скраб",
+      "кофе"
+    ],
+    "volume": "250 мл"
+  },
+  {
+    "slug": "chanel-coco-mademoiselle-edp",
+    "title": "Chanel Coco Mademoiselle парфюмерная вода",
+    "brand": "Chanel",
+    "category": "perfume",
+    "price": 12990,
+    "price_label": "12 990 ₽",
+    "wholesale": false,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Свежий восточный аромат с нотами апельсина и пачули",
+    "description": "Свежий восточный аромат с нотами апельсина и пачули. Оригинальный аромат из официальных поставок с гарантией подлинности. Оригинальная продукция Chanel — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/chanel-coco-mademoiselle-edp/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/chanel-coco-mademoiselle-edp/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/chanel-coco-mademoiselle-edp/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/chanel-coco-mademoiselle-edp/2.jpg"
+    ],
+    "tags": [
+      "женский",
+      "парфюм",
+      "chanel"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "dior-jadore-edp",
+    "title": "Dior J'adore парфюмерная вода",
+    "brand": "Dior",
+    "category": "perfume",
+    "price": 11490,
+    "price_label": "11 490 ₽",
+    "wholesale": false,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Цветочный аромат с нотами жасмина и розы",
+    "description": "Цветочный аромат с нотами жасмина и розы. Оригинальный аромат из официальных поставок с гарантией подлинности. Оригинальная продукция Dior — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/dior-jadore-edp/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/dior-jadore-edp/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-jadore-edp/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-jadore-edp/2.jpg"
+    ],
+    "tags": [
+      "женский",
+      "парфюм",
+      "dior"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "dior-sauvage-edt",
+    "title": "Dior Sauvage туалетная вода",
+    "brand": "Dior",
+    "category": "perfume",
+    "price": 9990,
+    "price_label": "9 990 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Свежий пряный мужской аромат с бергамотом",
+    "description": "Свежий пряный мужской аромат с бергамотом. Оригинальный аромат из официальных поставок с гарантией подлинности. Оригинальная продукция Dior — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/dior-sauvage-edt/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/dior-sauvage-edt/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-sauvage-edt/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-sauvage-edt/2.jpg"
+    ],
+    "tags": [
+      "мужской",
+      "парфюм",
+      "dior"
+    ],
+    "volume": "60 мл"
+  },
+  {
+    "slug": "chanel-chance-eau-tendre",
+    "title": "Chanel Chance Eau Tendre туалетная вода",
+    "brand": "Chanel",
+    "category": "perfume",
+    "price": 11990,
+    "price_label": "11 990 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Нежный фруктово-цветочный аромат",
+    "description": "Нежный фруктово-цветочный аромат. Оригинальный аромат из официальных поставок с гарантией подлинности. Оригинальная продукция Chanel — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/chanel-chance-eau-tendre/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/chanel-chance-eau-tendre/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/chanel-chance-eau-tendre/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/chanel-chance-eau-tendre/2.jpg"
+    ],
+    "tags": [
+      "женский",
+      "парфюм",
+      "chanel"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "loccitane-cherry-blossom-edt",
+    "title": "L'Occitane Cherry Blossom туалетная вода",
+    "brand": "L'Occitane",
+    "category": "perfume",
+    "price": 4290,
+    "price_label": "4 290 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Лёгкий весенний аромат цветущей вишни",
+    "description": "Лёгкий весенний аромат цветущей вишни. Оригинальный аромат из официальных поставок с гарантией подлинности. Оригинальная продукция L'Occitane — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loccitane-cherry-blossom-edt/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loccitane-cherry-blossom-edt/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-cherry-blossom-edt/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-cherry-blossom-edt/2.jpg"
+    ],
+    "tags": [
+      "женский",
+      "парфюм",
+      "вишня"
+    ],
+    "volume": "75 мл"
+  },
+  {
+    "slug": "essie-ballet-slippers",
+    "title": "Essie Лак для ногтей Ballet Slippers",
+    "brand": "Essie",
+    "category": "nailcare",
+    "price": 690,
+    "price_label": "690 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Культовый нежно-розовый оттенок с плотным покрытием",
+    "description": "Культовый нежно-розовый оттенок с плотным покрытием. Подходит для домашнего маникюра и профессионального использования. Оригинальная продукция Essie — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/essie-ballet-slippers/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/essie-ballet-slippers/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/essie-ballet-slippers/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/essie-ballet-slippers/2.jpg"
+    ],
+    "tags": [
+      "лак",
+      "ногти",
+      "маникюр"
+    ],
+    "volume": "13,5 мл"
+  },
+  {
+    "slug": "opi-nail-envy",
+    "title": "OPI Nail Envy средство для укрепления ногтей",
+    "brand": "OPI",
+    "category": "nailcare",
+    "price": 1890,
+    "price_label": "1 890 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Укрепляет тонкие и ломкие ногти",
+    "description": "Укрепляет тонкие и ломкие ногти. Подходит для домашнего маникюра и профессионального использования. Оригинальная продукция OPI — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/opi-nail-envy/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/opi-nail-envy/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/opi-nail-envy/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/opi-nail-envy/2.jpg"
+    ],
+    "tags": [
+      "ногти",
+      "укрепление"
+    ],
+    "volume": "15 мл"
+  },
+  {
+    "slug": "essie-gel-setter",
+    "title": "Essie Gel Setter верхнее покрытие",
+    "brand": "Essie",
+    "category": "nailcare",
+    "price": 790,
+    "price_label": "790 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Топ с гелевым блеском без лампы",
+    "description": "Топ с гелевым блеском без лампы. Подходит для домашнего маникюра и профессионального использования. Оригинальная продукция Essie — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/essie-gel-setter/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/essie-gel-setter/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/essie-gel-setter/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/essie-gel-setter/2.jpg"
+    ],
+    "tags": [
+      "ногти",
+      "топ",
+      "покрытие"
+    ],
+    "volume": "13,5 мл"
+  },
+  {
+    "slug": "sally-hansen-cuticle-oil",
+    "title": "Sally Hansen Масло для кутикулы",
+    "brand": "Sally Hansen",
+    "category": "nailcare",
+    "price": 590,
+    "price_label": "590 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Смягчает и питает кутикулу",
+    "description": "Смягчает и питает кутикулу. Подходит для домашнего маникюра и профессионального использования. Оригинальная продукция Sally Hansen — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/sally-hansen-cuticle-oil/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/sally-hansen-cuticle-oil/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/sally-hansen-cuticle-oil/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/sally-hansen-cuticle-oil/2.jpg"
+    ],
+    "tags": [
+      "ногти",
+      "кутикула",
+      "масло"
+    ],
+    "volume": "11 мл"
+  },
+  {
+    "slug": "opi-polish-remover",
+    "title": "OPI Жидкость для снятия лака",
+    "brand": "OPI",
+    "category": "nailcare",
+    "price": 690,
+    "price_label": "690 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Бережно снимает лак без пересушивания ногтей",
+    "description": "Бережно снимает лак без пересушивания ногтей. Подходит для домашнего маникюра и профессионального использования. Оригинальная продукция OPI — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/opi-polish-remover/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/opi-polish-remover/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/opi-polish-remover/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/opi-polish-remover/2.jpg"
+    ],
+    "tags": [
+      "ногти",
+      "снятие лака"
+    ],
+    "volume": "110 мл"
+  },
+  {
+    "slug": "real-techniques-everyday-essentials",
+    "title": "Real Techniques Набор кистей Everyday Essentials",
+    "brand": "Real Techniques",
+    "category": "accessories",
+    "price": 2490,
+    "price_label": "2 490 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Набор кистей для тона, румян и консилера",
+    "description": "Набор кистей для тона, румян и консилера. Качественный инструмент, который прослужит долго при правильном уходе. Оригинальная продукция Real Techniques — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/real-techniques-everyday-essentials/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/real-techniques-everyday-essentials/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/real-techniques-everyday-essentials/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/real-techniques-everyday-essentials/2.jpg"
+    ],
+    "tags": [
+      "кисти",
+      "макияж",
+      "набор"
+    ],
+    "volume": "5 шт."
+  },
+  {
+    "slug": "beautyblender-original",
+    "title": "Beautyblender Спонж Original",
+    "brand": "Beautyblender",
+    "category": "accessories",
+    "price": 1990,
+    "price_label": "1 990 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Спонж для безупречного нанесения тональных средств",
+    "description": "Спонж для безупречного нанесения тональных средств. Качественный инструмент, который прослужит долго при правильном уходе. Оригинальная продукция Beautyblender — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/beautyblender-original/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/beautyblender-original/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/beautyblender-original/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/beautyblender-original/2.jpg"
+    ],
+    "tags": [
+      "спонж",
+      "макияж"
+    ],
+    "volume": "1 шт."
+  },
+  {
+    "slug": "tangle-teezer-original",
+    "title": "Tangle Teezer Расчёска Original",
+    "brand": "Tangle Teezer",
+    "category": "accessories",
+    "price": 1590,
+    "price_label": "1 590 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Расчёска для лёгкого распутывания волос без боли",
+    "description": "Расчёска для лёгкого распутывания волос без боли. Качественный инструмент, который прослужит долго при правильном уходе. Оригинальная продукция Tangle Teezer — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/tangle-teezer-original/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/tangle-teezer-original/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/tangle-teezer-original/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/tangle-teezer-original/2.jpg"
+    ],
+    "tags": [
+      "расчёска",
+      "волосы"
+    ],
+    "volume": "1 шт."
+  },
+  {
+    "slug": "revlon-slant-tweezers",
+    "title": "Revlon Пинцет со скошенными кромками",
+    "brand": "Revlon",
+    "category": "accessories",
+    "price": 790,
+    "price_label": "790 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Точный пинцет для коррекции бровей",
+    "description": "Точный пинцет для коррекции бровей. Качественный инструмент, который прослужит долго при правильном уходе. Оригинальная продукция Revlon — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/revlon-slant-tweezers/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/revlon-slant-tweezers/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/revlon-slant-tweezers/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/revlon-slant-tweezers/2.jpg"
+    ],
+    "tags": [
+      "пинцет",
+      "брови"
+    ],
+    "volume": "1 шт."
+  },
+  {
+    "slug": "dewal-cosmetic-mirror",
+    "title": "Dewal Зеркало косметическое настольное",
+    "brand": "Dewal",
+    "category": "accessories",
+    "price": 1190,
+    "price_label": "1 190 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Двустороннее зеркало с увеличением ×3",
+    "description": "Двустороннее зеркало с увеличением ×3. Качественный инструмент, который прослужит долго при правильном уходе. Оригинальная продукция Dewal — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/dewal-cosmetic-mirror/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/dewal-cosmetic-mirror/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/dewal-cosmetic-mirror/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/dewal-cosmetic-mirror/2.jpg"
+    ],
+    "tags": [
+      "зеркало",
+      "аксессуары"
+    ],
+    "volume": "1 шт."
+  },
+  {
+    "slug": "nivea-men-shaving-foam",
+    "title": "Nivea Men Пена для бритья Sensitive",
+    "brand": "Nivea",
+    "category": "men",
+    "price": 390,
+    "price_label": "390 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Пена для чувствительной кожи без раздражения",
+    "description": "Пена для чувствительной кожи без раздражения. Разработано с учётом особенностей мужской кожи. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-men-shaving-foam/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-men-shaving-foam/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-men-shaving-foam/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-men-shaving-foam/2.jpg"
+    ],
+    "tags": [
+      "бритьё",
+      "мужской"
+    ],
+    "volume": "200 мл"
+  },
+  {
+    "slug": "nivea-men-after-shave-balm",
+    "title": "Nivea Men Бальзам после бритья",
+    "brand": "Nivea",
+    "category": "men",
+    "price": 690,
+    "price_label": "690 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Успокаивает кожу и снимает раздражение",
+    "description": "Успокаивает кожу и снимает раздражение. Разработано с учётом особенностей мужской кожи. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-men-after-shave-balm/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-men-after-shave-balm/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-men-after-shave-balm/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-men-after-shave-balm/2.jpg"
+    ],
+    "tags": [
+      "бритьё",
+      "мужской",
+      "бальзам"
+    ],
+    "volume": "100 мл"
+  },
+  {
+    "slug": "loreal-men-expert-hydra-energetic",
+    "title": "L'Oreal Men Expert Hydra Energetic гель для лица",
+    "brand": "L'Oreal",
+    "category": "men",
+    "price": 790,
+    "price_label": "790 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Тонизирующий увлажняющий гель против усталости",
+    "description": "Тонизирующий увлажняющий гель против усталости. Разработано с учётом особенностей мужской кожи. Оригинальная продукция L'Oreal — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loreal-men-expert-hydra-energetic/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loreal-men-expert-hydra-energetic/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-men-expert-hydra-energetic/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-men-expert-hydra-energetic/2.jpg"
+    ],
+    "tags": [
+      "мужской",
+      "лицо",
+      "увлажнение"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "dior-sauvage-deodorant",
+    "title": "Dior Sauvage дезодорант-стик",
+    "brand": "Dior",
+    "category": "men",
+    "price": 3990,
+    "price_label": "3 990 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Парфюмированный дезодорант с ароматом Sauvage",
+    "description": "Парфюмированный дезодорант с ароматом Sauvage. Разработано с учётом особенностей мужской кожи. Оригинальная продукция Dior — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/dior-sauvage-deodorant/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/dior-sauvage-deodorant/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-sauvage-deodorant/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-sauvage-deodorant/2.jpg"
+    ],
+    "tags": [
+      "мужской",
+      "дезодорант",
+      "dior"
+    ],
+    "volume": "75 г"
+  },
+  {
+    "slug": "ollin-men-tonic-shampoo",
+    "title": "Ollin Men Шампунь тонизирующий",
+    "brand": "Ollin",
+    "category": "men",
+    "price": 690,
+    "price_label": "690 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Освежающий шампунь для ежедневного мытья",
+    "description": "Освежающий шампунь для ежедневного мытья. Разработано с учётом особенностей мужской кожи. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-men-tonic-shampoo/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-men-tonic-shampoo/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-men-tonic-shampoo/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-men-tonic-shampoo/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "мужской",
+      "шампунь"
+    ],
+    "volume": "250 мл"
+  },
+  {
+    "slug": "garnier-ambre-solaire-spf50",
+    "title": "Garnier Ambre Solaire молочко SPF 50",
+    "brand": "Garnier",
+    "category": "sun-protection",
+    "price": 990,
+    "price_label": "990 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Водостойкое солнцезащитное молочко для всей семьи",
+    "description": "Водостойкое солнцезащитное молочко для всей семьи. Надёжно защищает от UVA- и UVB-лучей; наносите за 15 минут до выхода на солнце. Оригинальная продукция Garnier — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/garnier-ambre-solaire-spf50/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/garnier-ambre-solaire-spf50/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/garnier-ambre-solaire-spf50/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/garnier-ambre-solaire-spf50/2.jpg"
+    ],
+    "tags": [
+      "spf",
+      "солнце",
+      "защита"
+    ],
+    "volume": "200 мл"
+  },
+  {
+    "slug": "nivea-sun-spray-spf30",
+    "title": "Nivea Sun спрей SPF 30",
+    "brand": "Nivea",
+    "category": "sun-protection",
+    "price": 1090,
+    "price_label": "1 090 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Лёгкий спрей с мгновенной защитой от солнца",
+    "description": "Лёгкий спрей с мгновенной защитой от солнца. Надёжно защищает от UVA- и UVB-лучей; наносите за 15 минут до выхода на солнце. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-sun-spray-spf30/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-sun-spray-spf30/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-sun-spray-spf30/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-sun-spray-spf30/2.jpg"
+    ],
+    "tags": [
+      "spf",
+      "солнце",
+      "спрей"
+    ],
+    "volume": "200 мл"
+  },
+  {
+    "slug": "la-roche-posay-anthelios-spf50",
+    "title": "La Roche-Posay Anthelios флюид SPF 50+",
+    "brand": "La Roche-Posay",
+    "category": "sun-protection",
+    "price": 2190,
+    "price_label": "2 190 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Невесомый флюид для лица с очень высокой защитой",
+    "description": "Невесомый флюид для лица с очень высокой защитой. Надёжно защищает от UVA- и UVB-лучей; наносите за 15 минут до выхода на солнце. Оригинальная продукция La Roche-Posay — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/la-roche-posay-anthelios-spf50/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/la-roche-posay-anthelios-spf50/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/la-roche-posay-anthelios-spf50/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/la-roche-posay-anthelios-spf50/2.jpg"
+    ],
+    "tags": [
+      "spf",
+      "лицо",
+      "солнце"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "garnier-after-sun-milk",
+    "title": "Garnier Ambre Solaire молочко после загара",
+    "brand": "Garnier",
+    "category": "sun-protection",
+    "price": 690,
+    "price_label": "690 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Охлаждает и увлажняет кожу после солнца",
+    "description": "Охлаждает и увлажняет кожу после солнца. Надёжно защищает от UVA- и UVB-лучей; наносите за 15 минут до выхода на солнце. Оригинальная продукция Garnier — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/garnier-after-sun-milk/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/garnier-after-sun-milk/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/garnier-after-sun-milk/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/garnier-after-sun-milk/2.jpg"
+    ],
+    "tags": [
+      "после загара",
+      "солнце"
+    ],
+    "volume": "200 мл"
+  },
+  {
+    "slug": "loreal-uv-defender-spf50",
+    "title": "L'Oreal UV Defender крем SPF 50+",
+    "brand": "L'Oreal",
+    "category": "sun-protection",
+    "price": 1290,
+    "price_label": "1 290 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Ежедневный увлажняющий крем для лица с SPF",
+    "description": "Ежедневный увлажняющий крем для лица с SPF. Надёжно защищает от UVA- и UVB-лучей; наносите за 15 минут до выхода на солнце. Оригинальная продукция L'Oreal — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loreal-uv-defender-spf50/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loreal-uv-defender-spf50/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-uv-defender-spf50/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loreal-uv-defender-spf50/2.jpg"
+    ],
+    "tags": [
+      "spf",
+      "лицо",
+      "крем"
+    ],
+    "volume": "50 мл"
+  },
+  {
+    "slug": "loccitane-shea-gift-set",
+    "title": "L'Occitane Подарочный набор «Карите»",
+    "brand": "L'Occitane",
+    "category": "gift-sets",
+    "price": 4990,
+    "price_label": "4 990 ₽",
+    "wholesale": false,
+    "featured": true,
+    "in_stock": true,
+    "short_description": "Крем для рук, бальзам для губ и мыло с маслом ши",
+    "description": "Крем для рук, бальзам для губ и мыло с маслом ши. Набор упакован в фирменную подарочную коробку — готовый подарок к любому празднику. Оригинальная продукция L'Occitane — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/loccitane-shea-gift-set/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-gift-set/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-gift-set/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/loccitane-shea-gift-set/2.jpg"
+    ],
+    "tags": [
+      "подарок",
+      "набор",
+      "ши"
+    ],
+    "volume": "3 предмета"
+  },
+  {
+    "slug": "ollin-care-moisture-gift-set",
+    "title": "Ollin Набор Care «Увлажнение»",
+    "brand": "Ollin",
+    "category": "gift-sets",
+    "price": 1590,
+    "price_label": "1 590 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Шампунь и кондиционер для увлажнения волос",
+    "description": "Шампунь и кондиционер для увлажнения волос. Набор упакован в фирменную подарочную коробку — готовый подарок к любому празднику. Оригинальная продукция Ollin — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/ollin-care-moisture-gift-set/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/ollin-care-moisture-gift-set/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-care-moisture-gift-set/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/ollin-care-moisture-gift-set/2.jpg"
+    ],
+    "tags": [
+      "ollin",
+      "подарок",
+      "набор"
+    ],
+    "volume": "2 × 250 мл"
+  },
+  {
+    "slug": "nivea-gentle-care-gift-set",
+    "title": "Nivea Подарочный набор «Нежный уход»",
+    "brand": "Nivea",
+    "category": "gift-sets",
+    "price": 990,
+    "price_label": "990 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Гель для душа, молочко для тела и крем",
+    "description": "Гель для душа, молочко для тела и крем. Набор упакован в фирменную подарочную коробку — готовый подарок к любому празднику. Оригинальная продукция Nivea — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/nivea-gentle-care-gift-set/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/nivea-gentle-care-gift-set/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-gentle-care-gift-set/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/nivea-gentle-care-gift-set/2.jpg"
+    ],
+    "tags": [
+      "подарок",
+      "набор"
+    ],
+    "volume": "3 предмета"
+  },
+  {
+    "slug": "dior-jadore-gift-set",
+    "title": "Dior J'adore подарочный набор",
+    "brand": "Dior",
+    "category": "gift-sets",
+    "price": 13990,
+    "price_label": "13 990 ₽",
+    "wholesale": false,
+    "featured": false,
+    "in_stock": true,
+    "short_description": "Парфюмерная вода 50 мл и лосьон для тела",
+    "description": "Парфюмерная вода 50 мл и лосьон для тела. Набор упакован в фирменную подарочную коробку — готовый подарок к любому празднику. Оригинальная продукция Dior — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/dior-jadore-gift-set/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/dior-jadore-gift-set/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-jadore-gift-set/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/dior-jadore-gift-set/2.jpg"
+    ],
+    "tags": [
+      "подарок",
+      "набор",
+      "парфюм"
+    ],
+    "volume": "2 предмета"
+  },
+  {
+    "slug": "maybelline-bright-eyes-gift-set",
+    "title": "Maybelline Набор «Сияющий взгляд»",
+    "brand": "Maybelline",
+    "category": "gift-sets",
+    "price": 1290,
+    "price_label": "1 290 ₽",
+    "wholesale": true,
+    "featured": false,
+    "in_stock": false,
+    "short_description": "Тушь Lash Sensational и карандаш для глаз",
+    "description": "Тушь Lash Sensational и карандаш для глаз. Набор упакован в фирменную подарочную коробку — готовый подарок к любому празднику. Оригинальная продукция Maybelline — продаём в розницу и оптом. Для заказа напишите нам в WhatsApp или Telegram.",
+    "featured_image": "https://files.groznet.com/zaracosmet/products/maybelline-bright-eyes-gift-set/main.jpg",
+    "images": [
+      "https://files.groznet.com/zaracosmet/products/maybelline-bright-eyes-gift-set/main.jpg",
+      "https://files.groznet.com/zaracosmet/products/maybelline-bright-eyes-gift-set/1.jpg",
+      "https://files.groznet.com/zaracosmet/products/maybelline-bright-eyes-gift-set/2.jpg"
+    ],
+    "tags": [
+      "подарок",
+      "набор",
+      "макияж"
+    ],
+    "volume": "2 предмета"
+  }
+]

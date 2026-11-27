@@ -1,0 +1,20 @@
+{{- /* Blog card (list + "other posts"). Context: post page. */ -}}
+<article class="blog-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition">
+    <a href="{{ .RelPermalink }}" class="block overflow-hidden h-48 bg-pink-50">
+        <img src="{{ .Params.image }}" alt="{{ .Title }}" loading="lazy" onerror="this.onerror=null;this.src='/assets/images/placeholder.svg'" class="blog-img w-full h-full object-cover">
+    </a>
+    <div class="p-5">
+        <div class="flex items-center gap-2 text-xs text-gray-500 mb-2">
+            <span><i class="far fa-calendar-alt mr-1"></i> {{ .Date | time.Format ":date_long" }}</span>
+            <span class="w-1 h-1 bg-gray-300 rounded-full"></span>
+            <span>{{ .Params.rubric }}</span>
+        </div>
+        <h2 class="text-xl font-bold font-heading mb-2">
+            <a href="{{ .RelPermalink }}" class="hover:text-primary transition">{{ .Title }}</a>
+        </h2>
+        <p class="text-gray-600 text-sm mb-4">{{ .Description }}</p>
+        <a href="{{ .RelPermalink }}" class="inline-flex items-center text-primary font-medium text-sm hover:underline">
+            Читать далее <i class="fas fa-arrow-right ml-2 text-xs"></i>
+        </a>
+    </div>
+</article>

@@ -1,0 +1,124 @@
+{{ define "main" }}
+    <main class="flex-grow py-10">
+        <div class="container mx-auto px-4">
+            <!-- Breadcrumbs & Heading -->
+            <div class="mb-8">
+                <nav class="text-sm text-gray-500 mb-2">
+                    <a href="/" class="hover:text-primary transition">Главная</a>
+                    <span class="mx-2">/</span>
+                    <span class="text-gray-800">Корзина</span>
+                </nav>
+                <h1 class="font-heading text-3xl md:text-4xl font-bold text-dark">Ваша корзина</h1>
+            </div>
+
+            <!-- Cart Grid Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Items Table Section -->
+                <div class="lg:col-span-2 bg-white rounded-2xl shadow-sm p-4 sm:p-6">
+                    <div class="hidden sm:grid grid-cols-12 pb-4 border-b text-sm font-semibold text-gray-500">
+                        <div class="col-span-6">Товар</div>
+                        <div class="col-span-2 text-center">Цена</div>
+                        <div class="col-span-2 text-center">Количество</div>
+                        <div class="col-span-2 text-right">Итого</div>
+                    </div>
+
+                    <div class="divide-y divide-gray-100" id="cart-items-container">
+                        <!-- Sample Cart Item -->
+                        <div class="py-4 sm:py-6 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+                            <div class="sm:col-span-6 flex items-center gap-4">
+                                <img src="https://via.placeholder.com/100" alt="Увлажняющий крем" class="w-20 h-20 object-cover rounded-xl border border-gray-100 flex-shrink-0">
+                                <div>
+                                    <h3 class="font-semibold text-dark hover:text-primary transition"><a href="#">Увлажняющий крем для лица</a></h3>
+                                    <p class="text-xs text-gray-400 mt-1">Объем: 50 мл</p>
+                                    <button class="text-xs text-accent hover:underline mt-2 flex items-center gap-1 sm:hidden">
+                                        <i class="far fa-trash-alt"></i> Удалить
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="sm:col-span-2 text-left sm:text-center font-medium text-dark">
+                                <span class="sm:hidden text-gray-400 text-sm">Цена: </span>1 200 ₽
+                            </div>
+
+                            <div class="sm:col-span-2 flex justify-start sm:justify-center">
+                                <div class="flex items-center border border-gray-200 rounded-lg overflow-hidden">
+                                    <button class="px-2.5 py-1 text-gray-500 hover:bg-gray-100 transition">-</button>
+                                    <input type="number" value="1" min="1" class="w-10 text-center text-sm font-medium focus:outline-none py-1">
+                                    <button class="px-2.5 py-1 text-gray-500 hover:bg-gray-100 transition">+</button>
+                                </div>
+                            </div>
+
+                            <div class="sm:col-span-2 flex items-center justify-between sm:justify-end gap-4 font-bold text-primary">
+                                <span class="sm:hidden text-gray-400 font-normal text-sm">Итого:</span>
+                                <span>1 200 ₽</span>
+                                <button class="hidden sm:block text-gray-400 hover:text-accent transition">
+                                    <i class="far fa-trash-alt"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cart Actions -->
+                    <div class="mt-6 pt-6 border-t flex flex-col sm:flex-row justify-between items-center gap-4">
+                        <a href="/catalog/" class="text-sm font-medium text-secondary hover:text-primary transition flex items-center gap-2">
+                            <i class="fas fa-arrow-left"></i> Продолжить покупки
+                        </a>
+                        <button class="text-sm font-medium text-gray-500 hover:text-accent transition flex items-center gap-2">
+                            <i class="far fa-trash-alt"></i> Очистить корзину
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Order Summary Section -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-2xl shadow-sm p-6 sticky top-24">
+                        <h2 class="font-heading text-xl font-bold text-dark border-b pb-4 mb-6">Сумма заказа</h2>
+
+                        <!-- Promo Code Form -->
+                        <div class="mb-6">
+                            <label class="block text-xs font-semibold uppercase text-gray-500 mb-2">Промокод</label>
+                            <div class="flex gap-2">
+                                <input type="text" placeholder="Введите код" class="w-full px-3 py-2 border rounded-xl text-sm focus:outline-none focus:border-primary">
+                                <button class="bg-secondary text-white px-4 py-2 rounded-xl text-sm font-medium hover:bg-opacity-90 transition">Ок</button>
+                            </div>
+                        </div>
+
+                        <!-- Calculations -->
+                        <div class="space-y-3 text-sm border-b pb-4 mb-4">
+                            <div class="flex justify-between text-gray-600">
+                                <span>Товары (1)</span>
+                                <span class="font-medium text-dark">1 200 ₽</span>
+                            </div>
+                            <div class="flex justify-between text-gray-600">
+                                <span>Скидка</span>
+                                <span class="font-medium text-accent">-0 ₽</span>
+                            </div>
+                            <div class="flex justify-between text-gray-600">
+                                <span>Доставка</span>
+                                <span class="font-medium text-gray-400">Рассчитается далее</span>
+                            </div>
+                        </div>
+
+                        <!-- Total -->
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="font-bold text-lg text-dark">Итого:</span>
+                            <span class="font-bold text-2xl text-primary">1 200 ₽</span>
+                        </div>
+
+                        <!-- Checkout CTA -->
+                        <a href="/checkout/" class="block w-full bg-primary text-white text-center font-medium py-3.5 rounded-xl shadow-lg shadow-primary/30 hover:bg-opacity-90 transition mb-3">
+                            Оформить заказ
+                        </a>
+
+                        <!-- Fast WhatsApp Order -->
+                        <a href="https://wa.me/79284793889?text=Здравствуйте,%20хочу%20оформить%20заказ" class="block w-full border border-green-500 text-green-600 text-center font-medium py-3 rounded-xl hover:bg-green-50 transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i> Заказать в WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+{{ end }}

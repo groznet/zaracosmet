@@ -1,0 +1,25 @@
+{{- /* <title>, meta description, canonical, Open Graph. Pages set seo_title / seo_description in front matter or via content adapters. */ -}}
+{{- $title := printf "%s — %s" .Title site.Title -}}
+{{- if .IsHome -}}
+  {{- $title = site.Params.homeTitle -}}
+{{- else if eq .Kind "404" -}}
+  {{- $title = printf "Страница не найдена — %s" site.Title -}}
+{{- else if .Params.seo_title -}}
+  {{- $title = .Params.seo_title -}}
+{{- end -}}
+{{- $desc := .Params.seo_description | default .Description | default site.Params.description -}}
+{{- if and (eq .Kind "section") (eq .Section "catalog") -}}
+  {{- $desc = printf "Весь ассортимент: %d товаров от топовых брендов. Оригинальная косметика в Грозном — розница и опт, заказ через WhatsApp и Telegram." (len hugo.Data.products) -}}
+{{- end }}
+    <title>{{ $title }}</title>
+    <meta name="description" content="{{ $desc }}">
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{- if or .Params.noindex (eq .Kind "404") }}
+    <meta name="robots" content="noindex">
+    {{- end }}
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:locale" content="ru_RU">

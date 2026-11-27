@@ -1,0 +1,12 @@
+{{ define "main" }}
+    <main class="py-24 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold font-heading mb-4">Страница не найдена</h1>
+            <p class="text-gray-600 mb-8">Возможно, страница была перемещена или товар снят с продажи.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/catalog/" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-full font-medium transition">В каталог</a>
+                <a href="/" class="border-2 border-primary text-primary hover:bg-primary/10 px-8 py-3 rounded-full font-medium transition">На главную</a>
+            </div>
+        </div>
+    </main>
+{{ end }}

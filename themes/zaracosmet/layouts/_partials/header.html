@@ -1,0 +1,382 @@
+{{- $s := hugo.Data.settings -}}
+<!-- Top Bar -->
+<div class="bg-white border-b border-gray-100 py-2 hidden md:block">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+        <div class="flex items-center space-x-6">
+            <div class="flex items-center">
+                <i class="fas fa-map-marker-alt text-pink-500 mr-2"></i>
+                <span class="text-xs md:text-sm">{{ $s.address_short }}</span>
+            </div>
+            <div class="flex items-center">
+                <i class="fas fa-phone text-pink-500 mr-2"></i>
+                <a href="tel:{{ $s.phone_1 }}" class="text-xs md:text-sm hover:text-pink-600">{{ $s.phone_1_display }}</a>
+            </div>
+            <div class="flex items-center">
+                <i class="fas fa-phone text-pink-500 mr-2"></i>
+                <a href="tel:{{ $s.phone_2 }}" class="text-xs md:text-sm hover:text-pink-600">{{ $s.phone_2_display }}</a>
+            </div>
+            <div class="flex items-center">
+                <i class="fas fa-clock text-pink-500 mr-2"></i>
+                <span class="text-xs md:text-sm">{{ $s.hours_label }}</span>
+            </div>
+        </div>
+        <div class="flex items-center space-x-4">
+            <span class="text-xs md:text-sm">Следите за нами:</span>
+            <div class="flex space-x-3">
+                <a href="{{ $s.telegram }}" target="_blank" rel="noopener" aria-label="Telegram" class="text-gray-600 hover:text-pink-500 transition">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="{{ $s.instagram }}" target="_blank" rel="noopener" aria-label="Instagram" class="text-gray-600 hover:text-pink-500 transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="{{ partial "wa-link.html" "" }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="text-gray-600 hover:text-pink-500 transition">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Main Header -->
+<div class="container mx-auto px-4 py-4">
+    <div class="flex items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center">
+            <a href="/" aria-label="ZARA Cosmet — на главную" class="text-3xl font-bold font-serif text-pink-600 flex items-center">
+                {{ partial "logo-mark.html" "header" }}
+                ZARA
+            </a>
+            <span class="hidden md:block text-xs ml-2 bg-pink-100 text-pink-800 px-2 py-1 rounded">Косметика и уход</span>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="hidden lg:flex flex-grow mx-8 max-w-2xl">
+            <div class="relative w-full" data-search>
+                <div class="search-bar flex border-2 border-pink-300 rounded-full overflow-hidden bg-white">
+                    <select data-search-category aria-label="Категория поиска" class="bg-gray-100 text-gray-700 px-4 py-2 border-r border-gray-200 focus:outline-none appearance-none">
+                        <option value="">Все категории</option>
+                        {{- range hugo.Data.categories }}
+                        <option value="{{ .slug }}">{{ .title }}</option>
+                        {{- end }}
+                    </select>
+                    <input data-search-input type="search" placeholder="Поиск по названию, бренду…" aria-label="Поиск товаров" aria-expanded="false" autocomplete="off" class="flex-grow px-4 py-2 focus:outline-none">
+                    <button data-search-submit type="button" aria-label="Найти" class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-2 transition">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div data-search-results class="hidden absolute left-0 right-0 top-full mt-2 bg-white rounded-xl shadow-lg border border-gray-100 z-50 overflow-hidden max-h-96 overflow-y-auto"></div>
+                <div class="absolute left-0 right-0 mt-1 text-xs text-gray-500 pl-4">
+                    Популярное: <a href="/catalog/?q=ollin" class="text-pink-600 hover:underline ml-2">Ollin</a>, 
+                    <a href="/catalog/?q=помада" class="text-pink-600 hover:underline ml-2">Помады</a>, 
+                    <a href="/catalog/?q=крем" class="text-pink-600 hover:underline ml-2">Кремы</a>, 
+                    <a href="/catalog/perfume/" class="text-pink-600 hover:underline ml-2">Духи</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Icons -->
+        <div class="flex items-center space-x-4 lg:space-x-6">
+            <!-- Compare -->
+            <div class="hidden md:block relative">
+                <a href="#" class="text-gray-700 hover:text-pink-600 transition flex flex-col items-center">
+                    <i class="fas fa-balance-scale text-xl"></i>
+                    <span class="text-xs mt-1">Сравнить</span>
+                </a>
+            </div>
+            
+            <!-- Wishlist -->
+            <div class="relative">
+                <a href="#" class="text-gray-700 hover:text-pink-600 transition flex flex-col items-center">
+                    <i class="fas fa-heart text-xl"></i>
+                    <span class="text-xs mt-1">Избранное</span>
+                    <span class="notification-badge mr-2.5">3</span>
+                </a>
+            </div>
+            
+            <!-- Cart -->
+            <div class="relative">
+                <a href="#" class="text-gray-700 hover:text-pink-600 transition flex flex-col items-center">
+                    <i class="fas fa-shopping-cart text-xl"></i>
+                    <span class="text-xs mt-1">Корзина</span>
+                    <span class="notification-badge">2</span>
+                </a>
+            </div>
+            
+            <!-- Account -->
+            <div class="relative dropdown">
+                <a href="#" class="text-gray-700 hover:text-pink-600 transition flex flex-col items-center">
+                    <i class="fas fa-user-circle text-xl"></i>
+                    <span class="text-xs mt-1">Войти</span>
+                </a>
+                <div class="absolute right-0 top-full mt-2 w-48 bg-white shadow-lg z-50 dropdown-content">
+                    <a href="#" class="dropdown-item"><i class="fas fa-sign-in-alt mr-2"></i> Войти</a>
+                    <a href="#" class="dropdown-item"><i class="fas fa-user-plus mr-2"></i> Регистрация</a>
+                    <div class="border-t my-2"></div>
+                    <a href="#" class="dropdown-item"><i class="fas fa-user mr-2"></i> Профиль</a>
+                    <a href="#" class="dropdown-item"><i class="fas fa-shopping-bag mr-2"></i> Мои заказы</a>
+                    <a href="#" class="dropdown-item"><i class="fas fa-heart mr-2"></i> Избранное</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Navigation Bar -->
+<nav class="border-t border-gray-100 py-3 hidden md:block">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between">
+            <!-- Main Navigation -->
+            <div class="flex space-x-1">
+                <a href="/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-home mr-2"></i> Главная
+                </a>
+                
+                <!-- Catalog Mega Menu -->
+                <div class="dropdown">
+                    <a href="/catalog/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                        <i class="fas fa-store mr-2"></i> Каталог
+                        <i class="fas fa-chevron-down text-xs ml-2"></i>
+                    </a>
+                    
+                    <!-- Mega Menu Dropdown -->
+                    <div class="dropdown-content" style="width: 1280px; left: -100px; padding: 0;">
+                        <div class="grid md:grid-cols-4 gap-0">
+                            <!-- Column 1: Уход за кожей + Защита от солнца -->
+                            <div class="p-6 border-r border-gray-100">
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center">
+                                    <a href="/catalog/skincare/" class="flex items-center hover:underline"><i class="fas fa-spa mr-2"></i> Уход за кожей</a>
+                                </h3>
+                                <ul class="space-y-2 mb-4">
+                                    <li><a href="/catalog/skincare/?q=очищение" class="text-gray-600 hover:text-pink-600 text-sm block">Очищение</a></li>
+                                    <li><a href="/catalog/skincare/?q=крем" class="text-gray-600 hover:text-pink-600 text-sm block">Кремы</a></li>
+                                    <li><a href="/catalog/skincare/?q=сыворотка" class="text-gray-600 hover:text-pink-600 text-sm block">Сыворотки</a></li>
+                                    <li><a href="/catalog/skincare/" class="text-gray-600 hover:text-pink-600 text-sm block">Все для кожи →</a></li>
+                                </ul>
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center mt-4">
+                                    <a href="/catalog/sun-protection/" class="flex items-center hover:underline"><i class="fas fa-sun mr-2"></i> Защита от солнца</a>
+                                </h3>
+                                <ul class="space-y-2">
+                                    <li><a href="/catalog/sun-protection/?q=spf" class="text-gray-600 hover:text-pink-600 text-sm block">Средства с SPF</a></li>
+                                    <li><a href="/catalog/sun-protection/?q=после загара" class="text-gray-600 hover:text-pink-600 text-sm block">После загара</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Column 2: Макияж + Парфюмерия -->
+                            <div class="p-6 border-r border-gray-100">
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center">
+                                    <a href="/catalog/makeup/" class="flex items-center hover:underline"><i class="fas fa-paint-brush mr-2"></i> Макияж</a>
+                                </h3>
+                                <ul class="space-y-2 mb-4">
+                                    <li><a href="/catalog/makeup/?q=лицо" class="text-gray-600 hover:text-pink-600 text-sm block">Лицо (тональные, пудра)</a></li>
+                                    <li><a href="/catalog/makeup/?q=губы" class="text-gray-600 hover:text-pink-600 text-sm block">Губы (помады)</a></li>
+                                    <li><a href="/catalog/makeup/?q=глаза" class="text-gray-600 hover:text-pink-600 text-sm block">Глаза (тушь)</a></li>
+                                </ul>
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center mt-4">
+                                    <a href="/catalog/perfume/" class="flex items-center hover:underline"><i class="fas fa-air-freshener mr-2"></i> Парфюмерия</a>
+                                </h3>
+                                <ul class="space-y-2">
+                                    <li><a href="/catalog/perfume/?q=женский" class="text-gray-600 hover:text-pink-600 text-sm block">Женские ароматы</a></li>
+                                    <li><a href="/catalog/perfume/?q=мужской" class="text-gray-600 hover:text-pink-600 text-sm block">Мужские ароматы</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Column 3: Волосы + Тело + Ногти -->
+                            <div class="p-6 border-r border-gray-100">
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center">
+                                    <a href="/catalog/haircare/" class="flex items-center hover:underline"><i class="fas fa-cut mr-2"></i> Уход за волосами</a>
+                                </h3>
+                                <ul class="space-y-2 mb-4">
+                                    <li><a href="/catalog/haircare/?brand=Ollin" class="text-gray-600 hover:text-pink-600 text-sm block">Ollin Professional</a></li>
+                                    <li><a href="/catalog/haircare/?q=шампунь" class="text-gray-600 hover:text-pink-600 text-sm block">Шампуни</a></li>
+                                    <li><a href="/catalog/haircare/?q=маска" class="text-gray-600 hover:text-pink-600 text-sm block">Маски</a></li>
+                                    <li><a href="/catalog/haircare/?q=масло" class="text-gray-600 hover:text-pink-600 text-sm block">Масла</a></li>
+                                </ul>
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center mt-4">
+                                    <a href="/catalog/bodycare/" class="flex items-center hover:underline"><i class="fas fa-pump-soap mr-2"></i> Уход за телом</a>
+                                </h3>
+                                <ul class="space-y-2 mb-4">
+                                    <li><a href="/catalog/bodycare/?q=скраб" class="text-gray-600 hover:text-pink-600 text-sm block">Скрабы</a></li>
+                                    <li><a href="/catalog/bodycare/?q=руки" class="text-gray-600 hover:text-pink-600 text-sm block">Кремы для рук</a></li>
+                                </ul>
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center mt-4">
+                                    <a href="/catalog/nailcare/" class="flex items-center hover:underline"><i class="fas fa-hand-sparkles mr-2"></i> Уход за ногтями</a>
+                                </h3>
+                            </div>
+
+                            <!-- Column 4: Мужчинам, аксессуары, подарки -->
+                            <div class="p-6">
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center">
+                                    <a href="/catalog/men/" class="flex items-center hover:underline"><i class="fas fa-male mr-2"></i> Уход для мужчин</a>
+                                </h3>
+                                <h3 class="font-bold text-pink-600 mb-3 flex items-center">
+                                    <a href="/catalog/accessories/" class="flex items-center hover:underline"><i class="fas fa-magic mr-2"></i> Инструменты и аксессуары</a>
+                                </h3>
+
+                                <!-- Promo Box -->
+                                <div class="bg-gradient-to-r from-pink-50 to-purple-50 rounded-lg p-4 mt-2">
+                                    <h4 class="font-bold text-pink-600 flex items-center">
+                                        <i class="fas fa-fire mr-2"></i> Горячие предложения
+                                    </h4>
+                                    <ul class="space-y-2 mt-2">
+                                        <li><a href="/catalog/gift-sets/" class="text-gray-600 hover:text-pink-600 text-sm block">Подарочные наборы</a></li>
+                                        <li><a href="/catalog/?wholesale=1" class="text-gray-600 hover:text-pink-600 text-sm block">Оптовым покупателям</a></li>
+                                        <li><a href="/catalog/?sort=popular" class="text-gray-600 hover:text-pink-600 text-sm block">Лидеры продаж</a></li>
+                                    </ul>
+                                </div>
+
+                                <!-- Top Brands -->
+                                <div class="mt-4">
+                                    <h4 class="font-bold text-gray-700 text-sm mb-2">Популярные бренды:</h4>
+                                    <div class="flex flex-wrap gap-2">
+                                        <a href="/catalog/?brand=Ollin" class="text-xs bg-gray-100 px-2 py-1 rounded text-gray-600 hover:text-pink-600">Ollin</a>
+                                        <a href="/catalog/?brand=Chanel" class="text-xs bg-gray-100 px-2 py-1 rounded text-gray-600 hover:text-pink-600">Chanel</a>
+                                        <a href="/catalog/?brand=Dior" class="text-xs bg-gray-100 px-2 py-1 rounded text-gray-600 hover:text-pink-600">Dior</a>
+                                        <a href="/catalog/?brand=L%27Oreal" class="text-xs bg-gray-100 px-2 py-1 rounded text-gray-600 hover:text-pink-600">L'Oreal</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Bottom Bar -->
+                        <div class="bg-gray-50 px-6 py-3 border-t border-gray-100 flex justify-between items-center">
+                            <span class="text-sm text-gray-600">
+                                <i class="fab fa-whatsapp text-pink-600 mr-1"></i> Заказ через WhatsApp и Telegram — розница и опт
+                            </span>
+                            <a href="/catalog/" class="text-pink-600 font-medium text-sm hover:underline flex items-center">
+                                Весь каталог <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Catalog Accordion (hidden by default, shown when clicking Каталог) -->
+                    <div class="mobile-catalog hidden mt-3 bg-white rounded-lg p-4 border border-gray-200">
+                        <a href="/catalog/skincare/" class="block mb-3 font-medium text-pink-600">Уход за кожей</a>
+                        <a href="/catalog/makeup/" class="block mb-3 font-medium text-pink-600">Макияж</a>
+                        <a href="/catalog/haircare/" class="block mb-3 font-medium text-pink-600">Уход за волосами</a>
+                        <a href="/catalog/bodycare/" class="block mb-3 font-medium text-pink-600">Уход за телом</a>
+                        <a href="/catalog/perfume/" class="block mb-3 font-medium text-pink-600">Парфюмерия</a>
+                        <a href="/catalog/nailcare/" class="block mb-3 font-medium text-pink-600">Уход за ногтями</a>
+                        <a href="/catalog/accessories/" class="block mb-3 font-medium text-pink-600">Инструменты и аксессуары</a>
+                        <a href="/catalog/men/" class="block mb-3 font-medium text-pink-600">Уход для мужчин</a>
+                        <a href="/catalog/sun-protection/" class="block mb-3 font-medium text-pink-600">Защита от солнца</a>
+                        <a href="/catalog/gift-sets/" class="block mb-3 font-medium text-pink-600">Подарочные наборы</a>
+                        <a href="/catalog/" class="block text-center bg-pink-600 text-white py-2 rounded-lg mt-3">Весь каталог</a>
+                    </div>
+                </div>
+                
+                <!-- Brands Dropdown -->
+                <div class="dropdown">
+                    <a href="/brands/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                        <i class="fas fa-copyright mr-2"></i> Бренды
+                        <i class="fas fa-chevron-down text-xs ml-2"></i>
+                    </a>
+                    <div class="dropdown-content grid grid-cols-2 gap-2 p-4" style="width: 400px;">
+                        <a href="/catalog/?brand=Chanel" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/chanel.svg" alt="" class="w-12 mr-2"> Chanel
+                        </a>
+                        <a href="/catalog/?brand=Dior" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/dior.svg" alt="" class="w-12 mr-2"> Dior
+                        </a>
+                        <a href="/catalog/?brand=L%27Oreal" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/loreal.svg" alt="" class="w-12 mr-2"> L'Oreal
+                        </a>
+                        <a href="/catalog/?brand=Maybelline" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/maybelline.svg" alt="" class="w-12 mr-2"> Maybelline
+                        </a>
+                        <a href="/catalog/?brand=Nivea" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/nivea.svg" alt="" class="w-12 mr-2"> Nivea
+                        </a>
+                        <a href="/catalog/?brand=Garnier" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/garnier.svg" alt="" class="w-12 mr-2"> Garnier
+                        </a>
+                        <a href="/catalog/?brand=L%27Occitane" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/loccitane.svg" alt="" class="w-12 mr-2"> L'Occitane
+                        </a>
+                        <a href="/catalog/?brand=Est%C3%A9e%20Lauder" class="dropdown-item flex items-center">
+                            <img src="/assets/images/brands/estee-lauder.svg" alt="" class="w-12 mr-2"> Estée Lauder
+                        </a>
+                        <div class="col-span-2 text-center mt-2">
+                            <a href="/brands/" class="text-pink-600 text-sm font-medium hover:underline">Все бренды →</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="/sale/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-percent mr-2"></i> Акции
+                </a>
+                
+                <a href="/latest/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-newspaper mr-2"></i> Новинки
+                </a>
+                
+                <a href="/gifts/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-gift mr-2"></i> Подарки
+                </a>
+                
+                <a href="/blog/" class="nav-link px-4 py-2 text-gray-700 hover:text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-book-open mr-2"></i> Блог
+                </a>
+            </div>
+            
+            <!-- Additional Links -->
+            <div class="flex items-center space-x-4">
+                <a href="/delivery/" class="text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-truck mr-2"></i> Доставка
+                </a>
+                <a href="/faq/" class="text-pink-600 font-medium flex items-center">
+                    <i class="fas fa-headset mr-2"></i> Помощь
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile Header -->
+<div class="md:hidden border-t border-gray-100 py-3">
+    <div class="container mx-auto px-4">
+        <!-- Mobile Search Bar -->
+        <div class="flex mb-3">
+            <div class="relative w-full" data-search>
+                <div class="search-bar flex border-2 border-pink-300 rounded-full overflow-hidden bg-white w-full">
+                    <button data-search-submit type="button" aria-label="Найти" class="bg-gray-100 text-gray-700 px-4 py-2">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input data-search-input type="search" placeholder="Поиск..." aria-label="Поиск товаров" aria-expanded="false" autocomplete="off" class="flex-grow px-2 py-2 focus:outline-none">
+                </div>
+                <div data-search-results class="hidden absolute left-0 right-0 top-full mt-2 bg-white rounded-xl shadow-lg border border-gray-100 z-50 overflow-hidden max-h-96 overflow-y-auto"></div>
+            </div>
+            <a href="/catalog/" aria-label="Каталог с фильтрами" class="ml-2 text-gray-700 w-10 h-10 flex items-center justify-center">
+                <i class="fas fa-filter text-xl"></i>
+            </a>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="flex justify-between items-center">
+            <a href="/catalog/" class="text-gray-700 flex flex-col items-center">
+                <i class="fas fa-th-large text-xl"></i>
+                <span class="text-xs mt-1">Каталог</span>
+            </a>
+            
+            <a href="/sale/" class="text-gray-700 flex flex-col items-center relative">
+                <i class="fas fa-percent text-xl"></i>
+                <span class="text-xs mt-1">Акции</span>
+                <span class="notification-badge bg-green-500">5</span>
+            </a>
+            
+            <a href="/gifts/" class="text-gray-700 flex flex-col items-center">
+                <i class="fas fa-gift text-xl"></i>
+                <span class="text-xs mt-1">Подарки</span>
+            </a>
+            
+            <a href="/contact/" class="text-gray-700 flex flex-col items-center">
+                <i class="fas fa-map-marker-alt text-xl"></i>
+                <span class="text-xs mt-1">Магазины</span>
+            </a>
+            
+            <a href="/my-account/" class="text-gray-700 flex flex-col items-center">
+                <i class="fas fa-user text-xl"></i>
+                <span class="text-xs mt-1">Профиль</span>
+            </a>
+        </div>
+    </div>
+</div>
